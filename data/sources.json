@@ -6606,9 +6606,9 @@
   "id": "src.royalsociety-phil-trans-history",
   "title": "History of Philosophical Transactions",
   "author": "The Royal Society（Publishing 350）",
-  "publisher": "2015",
-  "year": "https://royalsociety.org/journals/publishing-activities/publishing350/history-philosophical-transactions/ ；src.st-andrews-phil-trans",
-  "url": "",
+  "publisher": "The Royal Society",
+  "year": 2015,
+  "url": "https://royalsociety.org/journals/publishing-activities/publishing350/history-philosophical-transactions/",
   "kind": "primary",
   "existence": "verified",
   "checked_at": "2026-11-28",
@@ -8653,5 +8653,53 @@
   "existence": "verified",
   "checked_at": "2026-11-28",
   "note": "サイクル0005 の Researcher が提示し、Verifier が実在と内容を照合（L0005の主張照合）。"
+ },
+ {
+  "id": "src.founders-jefferson-notes-1776",
+  "title": "Notes of Proceedings in the Continental Congress, 7 June–1 August 1776",
+  "author": "Thomas Jefferson",
+  "publisher": "Founders Online, National Archives",
+  "year": 1776,
+  "url": "https://founders.archives.gov/documents/Jefferson/01-01-02-0160",
+  "kind": "primary",
+  "existence": "verified",
+  "checked_at": "2026-11-29",
+  "note": "サイクル0005 の教材照合（Verifier）で開いて内容を確認。"
+ },
+ {
+  "id": "src.allen2010-keynes",
+  "title": "The British Industrial Revolution in Global Perspective (Keynes Lecture in Economics)",
+  "author": "Robert C. Allen",
+  "publisher": "Proceedings of the British Academy 167",
+  "year": 2010,
+  "url": "https://www.thebritishacademy.ac.uk/documents/2079/pba167p199_0.pdf",
+  "kind": "primary",
+  "existence": "verified",
+  "checked_at": "2026-11-29",
+  "note": "サイクル0005 の教材照合（Verifier）で開いて内容を確認。"
+ },
+ {
+  "id": "src.newera2026-namibia",
+  "title": "Genocide: Germany willing to apologise",
+  "author": "New Era",
+  "publisher": "New Era (Namibia)",
+  "year": 2026,
+  "url": "https://neweralive.na/genocide-germany-willing-to-apologise/",
+  "kind": "news",
+  "existence": "verified",
+  "checked_at": "2026-11-29",
+  "note": "サイクル0005 の教材照合（Verifier）で開いて内容を確認。"
+ },
+ {
+  "id": "src.an2026-haiti-commission",
+  "title": "Question écrite n°16980 (réponse du gouvernement, 2026-09-15)：フランス・ハイチ歴史家合同委員会",
+  "author": "Assemblée nationale",
+  "publisher": "Assemblée nationale (France)",
+  "year": 2026,
+  "url": "https://questions.assemblee-nationale.fr/q17/17-16980QE.htm",
+  "kind": "agency",
+  "existence": "verified",
+  "checked_at": "2026-11-29",
+  "note": "サイクル0005 の教材照合（Verifier）で開いて内容を確認。"
  }
 ]
