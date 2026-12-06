@@ -2139,5 +2139,211 @@
   "sources": [
    "src.david1990"
   ]
+ },
+ {
+  "id": "e.0226",
+  "from": "con.nationalism",
+  "to": "evt.wwi",
+  "type": "causes",
+  "epistemic": "debate",
+  "note": "バルカンとセルビアのナショナリズムが同盟ブロックの硬直と結びつき、暗殺が連鎖反応を起こした（クラーク。比重は論争）",
+  "sources": [
+   "src.purdue2012-sleepwalkers-review"
+  ]
+ },
+ {
+  "id": "e.0227",
+  "from": "evt.wwi",
+  "to": "evt.russian-revolution",
+  "type": "causes",
+  "epistemic": "theory",
+  "note": "拙い戦争指導が帝政の崩壊の原因の一つに挙げられる",
+  "sources": [
+   "src.britannica-russian-revolution"
+  ]
+ },
+ {
+  "id": "e.0228",
+  "from": "evt.wwi",
+  "to": "evt.great-depression",
+  "type": "enables",
+  "epistemic": "theory",
+  "note": "大戦が金本位制を支えた信認と国際協力を壊した（アイケングリーン）",
+  "sources": [
+   "src.eichengreen1992-golden-fetters"
+  ]
+ },
+ {
+  "id": "e.0229",
+  "from": "evt.great-depression",
+  "to": "con.fascism-totalitarianism",
+  "type": "enables",
+  "epistemic": "debate",
+  "note": "恐慌で打撃を受けた有権者の一部がナチスに向かった（ふつうの経済投票。キングら 2008）",
+  "sources": [
+   "src.king2008-hitler-voting"
+  ]
+ },
+ {
+  "id": "e.0230",
+  "from": "evt.imperialism",
+  "to": "con.fascism-totalitarianism",
+  "type": "enables",
+  "epistemic": "debate",
+  "note": "帝国主義と人種主義が全体主義の地ならしをした（アーレント）。植民地の暴力とナチの暴力の連続性は論争中",
+  "sources": [
+   "src.sep-arendt",
+   "src.gerwarth-malinowski2009"
+  ]
+ },
+ {
+  "id": "e.0231",
+  "from": "evt.wwi",
+  "to": "evt.decolonization",
+  "type": "enables",
+  "epistemic": "theory",
+  "note": "「民族自決」の言葉が1919年に植民地の運動を一斉に刺激した（マネラの「ウィルソンの瞬間」）",
+  "sources": [
+   "src.manela2009-march-first"
+  ]
+ },
+ {
+  "id": "e.0232",
+  "from": "evt.wwii",
+  "to": "con.postwar-institutions",
+  "type": "causes",
+  "epistemic": "fact",
+  "note": "国連は戦時の連合国の同盟から作られた",
+  "sources": [
+   "src.state-history-un1945"
+  ]
+ },
+ {
+  "id": "e.0233",
+  "from": "evt.holocaust",
+  "to": "con.human-rights",
+  "type": "enables",
+  "epistemic": "theory",
+  "note": "レムキンの「ジェノサイド」の語と1948年のジェノサイド条約は、この経験から生まれた",
+  "sources": [
+   "src.ushmm-lemkin",
+   "src.schabas2008-un-avl-genocide"
+  ]
+ },
+ {
+  "id": "e.0234",
+  "from": "con.postwar-institutions",
+  "to": "evt.decolonization",
+  "type": "enables",
+  "epistemic": "debate",
+  "note": "国連は創設者の意図を超えて脱植民地化の場になった（マゾワー）。決議1514（1960）",
+  "sources": [
+   "src.fp2010-mazower",
+   "src.un-res1514"
+  ]
+ },
+ {
+  "id": "e.0235",
+  "from": "evt.imperialism",
+  "to": "evt.decolonization",
+  "type": "precedes",
+  "epistemic": "fact",
+  "note": "19世紀の植民地支配が、20世紀後半の独立の前提になった",
+  "sources": [
+   "src.un-res1514"
+  ]
+ },
+ {
+  "id": "e.0236",
+  "from": "evt.nuclear-weapons",
+  "to": "evt.cold-war",
+  "type": "enables",
+  "epistemic": "debate",
+  "note": "核抑止が大国間の直接の戦争を防いだとする通説と、核兵器は本質的に無関係だったとする異論（ミュラー）",
+  "sources": [
+   "src.mueller1988"
+  ]
+ },
+ {
+  "id": "e.0237",
+  "from": "evt.cold-war",
+  "to": "evt.japan-postwar",
+  "type": "enables",
+  "epistemic": "theory",
+  "note": "冷戦下の逆コースと朝鮮戦争の特需が日本の復興を助けた",
+  "sources": [
+   "src.state-japan-reconstruction",
+   "src.epa1954-whitepaper"
+  ]
+ },
+ {
+  "id": "e.0238",
+  "from": "evt.chinese-revolution",
+  "to": "evt.china-reform",
+  "type": "enables",
+  "epistemic": "debate",
+  "note": "毛沢東期の就学と公衆衛生の拡大が、改革期の成長の基盤になったとする見方（比重は論争）",
+  "sources": [
+   "src.babiarz2015"
+  ]
+ },
+ {
+  "id": "e.0239",
+  "from": "evt.china-reform",
+  "to": "con.global-inequality",
+  "type": "causes",
+  "epistemic": "theory",
+  "note": "中国が世界の極度の貧困の削減の約4分の3を占め、国家間の格差の縮小に大きく寄与した",
+  "sources": [
+   "src.wb-china-poverty2022",
+   "src.lakner-milanovic2016"
+  ]
+ },
+ {
+  "id": "e.0240",
+  "from": "evt.globalization",
+  "to": "con.global-inequality",
+  "type": "causes",
+  "epistemic": "debate",
+  "note": "グローバル化が国内の格差を広げたかは、貿易・技術・政策・税制のどれを重く見るかで論争がある",
+  "sources": [
+   "src.wir2022-ch2",
+   "src.imf-ostry2016"
+  ]
+ },
+ {
+  "id": "e.0241",
+  "from": "evt.integrated-circuit",
+  "to": "evt.internet",
+  "type": "enables",
+  "epistemic": "theory",
+  "note": "集積回路とマイクロプロセッサが、ネットワークにつながる計算機を安く大量にした",
+  "sources": [
+   "src.chm-silicon-engine"
+  ]
+ },
+ {
+  "id": "e.0242",
+  "from": "con.welfare-state",
+  "to": "con.great-acceleration",
+  "type": "part_of",
+  "epistemic": "theory",
+  "note": "黄金時代の高成長は、1950年以降の大加速の社会経済の側面である",
+  "sources": [
+   "src.steffen2015",
+   "src.maddison2001-oecd"
+  ]
+ },
+ {
+  "id": "e.0243",
+  "from": "evt.nuclear-weapons",
+  "to": "q.ai-vs-past-revolutions",
+  "type": "analogous",
+  "epistemic": "debate",
+  "note": "AIを原爆やマンハッタン計画にたとえる類比は、統治と政策を誤らせうる（類比は部分的にしか成り立たない）",
+  "sources": [
+   "src.afina-lewis2023",
+   "src.gibbons2026-wotr"
+  ]
  }
 ]

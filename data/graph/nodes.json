@@ -1903,27 +1903,37 @@
   "id": "evt.cold-war",
   "type": "event",
   "title": {
-   "ja": "冷戦・核兵器・国際機関・脱植民地化",
-   "en": "Cold War & decolonization"
+   "ja": "冷戦",
+   "en": "The Cold War"
   },
-  "summary": "1945〜1991年、冷戦と核兵器、国際機関の形成、脱植民地化が進んだ。",
+  "summary": "第二次世界大戦後から1991年まで続いた米ソの陣営の対立。米ソの直接の大戦争はなかったが、核軍拡と、朝鮮・ベトナム・コンゴ・インドネシアなど第三世界での戦争・介入・虐殺を伴った。起源の解釈は正統派（ソ連の膨張）・修正派（米国の膨張）・ポスト修正派に分かれ、ソ連文書の公開後も総合は生まれていない。ギャディスはこの時期を大国間の「長い平和」と呼んだが、ウェスタッドは第三世界の戦争と介入こそ中心だったと論じた。",
   "domains": [
    "D06"
   ],
   "level": 3,
   "parent": "thm.state-order",
   "time": {
-   "start_ya": 81,
+   "start_ya": 79,
    "end_ya": 35,
-   "label": "1945〜1991年"
+   "label": "1947年頃〜1991年",
+   "uncertainty": "始まりは1945〜47年で諸説"
   },
-  "epistemic": "fact",
+  "epistemic": "debate",
   "confidence": "high",
-  "sources": [],
+  "sources": [
+   "src.cup2014-coldwar-historiography",
+   "src.westad2005-global-cold-war",
+   "src.young2006-westad-review",
+   "src.loc-marshall-plan",
+   "src.state-history-cuban-missile",
+   "src.nsarchive2017-indonesia",
+   "src.britannica-korean-war-timeline",
+   "src.gaddis1986-long-peace"
+  ],
   "verification": {
-   "status": "unverified",
-   "date": null,
-   "by": null
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（L0006の主張照合）"
   },
   "target_level": 2,
   "curriculum": [
@@ -1934,6 +1944,11 @@
     "map_version": "1.0",
     "change": "作成",
     "reason": "引き継ぎ資料からの初期投入"
+   },
+   {
+    "map_version": "1.6",
+    "change": "訂正（中）：ラベルを「事実」から「論争」に。国際機関と脱植民地化を別のノードに分け、第三世界の「熱い」戦争を加える",
+    "reason": "起源の解釈は正統派・修正派・ポスト修正派で分かれる（Cambridge 2014）。脱植民地化を冷戦の一部として一つにまとめていた"
    }
   ]
  },
@@ -2062,10 +2077,10 @@
   "id": "evt.digital-revolution",
   "type": "event",
   "title": {
-   "ja": "半導体・コンピューター・インターネットの普及",
+   "ja": "デジタル革命：半導体・コンピューター・インターネット",
    "en": "Digital revolution"
   },
-  "summary": "1970〜2000年代、情報化が進み、産業の分業と世界経済が変わった。",
+  "summary": "1947年のトランジスタから、集積回路（1958〜59）、マイクロプロセッサ（1971）、ARPANET（1969）とTCP/IP（1983）、ウェブ（1989〜93）、スマートフォンの普及（2007年の iPhone の発表が象徴）へと続く情報技術の変化。研究資金・標準化・商用化という制度の中で形を取った。2026年にインターネットを使う人は世界人口の76%で、高所得国93%・低所得国32%と差が大きい。",
   "domains": [
    "D04",
    "D05"
@@ -2073,17 +2088,22 @@
   "level": 3,
   "parent": "thm.tech-history",
   "time": {
-   "start_ya": 56,
-   "end_ya": 21,
-   "label": "1970〜2000年代"
+   "start_ya": 79,
+   "end_ya": null,
+   "label": "1947年〜現在"
   },
   "epistemic": "fact",
   "confidence": "high",
-  "sources": [],
+  "sources": [
+   "src.chm-silicon-engine",
+   "src.isoc-brief-history",
+   "src.cern-short-history-web",
+   "src.itu-ff2026"
+  ],
   "verification": {
-   "status": "unverified",
-   "date": null,
-   "by": null
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（L0006の主張照合）"
   },
   "target_level": 3,
   "curriculum": [
@@ -2094,6 +2114,11 @@
     "map_version": "1.0",
     "change": "作成",
     "reason": "引き継ぎ資料からの初期投入"
+   },
+   {
+    "map_version": "1.6",
+    "change": "訂正（中）：年代を「1970〜2000年代」から「1947年〜現在」に。出典を登録",
+    "reason": "トランジスタ1947、集積回路1958〜59、ARPANET1969、WWW1989〜93（Computer History Museum、Internet Society、CERN）"
    }
   ]
  },
@@ -2443,10 +2468,10 @@
   "id": "evt.globalization",
   "type": "event",
   "title": {
-   "ja": "冷戦後の秩序と経済のグローバル化",
-   "en": "Post-Cold War globalization"
+   "ja": "グローバル化の二つの波と冷戦後の秩序",
+   "en": "Two waves of globalization and the post-Cold War order"
   },
-  "summary": "1991年以降、経済のグローバル化と中国の台頭が進み、相互依存と地政学が交錯している。",
+  "summary": "グローバル化は一直線ではない。商品価格の収束で測ると19世紀に大きな「爆発」があり（第一の波）、第一次世界大戦と戦間期に後退し、第二次世界大戦後に第二の波が始まって、貿易は世界の生産の50%を超えた。1991年の冷戦の終わりは、自由民主主義の最終的な勝利と読まれたこともあるが（フクヤマ）、その読み方は今日では強く批判されている。",
   "domains": [
    "D06",
    "D05"
@@ -2454,17 +2479,21 @@
   "level": 3,
   "parent": "thm.state-order",
   "time": {
-   "start_ya": 35,
-   "end_ya": 0,
-   "label": "1991年〜"
+   "start_ya": 81,
+   "end_ya": null,
+   "label": "1945年〜（第一の波は19世紀）"
   },
   "epistemic": "theory",
   "confidence": "medium",
-  "sources": [],
+  "sources": [
+   "src.owid-trade",
+   "src.orourke-williamson2000",
+   "src.suri2026-fp-fukuyama"
+  ],
   "verification": {
-   "status": "unverified",
-   "date": null,
-   "by": null
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（L0006の主張照合）"
   },
   "target_level": 2,
   "curriculum": [
@@ -2475,6 +2504,11 @@
     "map_version": "1.0",
     "change": "作成",
     "reason": "引き継ぎ資料からの初期投入"
+   },
+   {
+    "map_version": "1.6",
+    "change": "訂正（中）：始まりを「1991年以降」から、19世紀の第一の波と1945年以降の第二の波に。格差の論争を別ノードに",
+    "reason": "貿易開放度は19世紀に第一の波、戦後に第二の波（OWID、O'Rourke & Williamson 2000）"
    }
   ]
  },
@@ -3245,10 +3279,10 @@
   "id": "evt.world-wars",
   "type": "event",
   "title": {
-   "ja": "世界大戦・大恐慌・全体主義",
-   "en": "World wars & the Depression"
+   "ja": "二つの世界大戦と破局の時代",
+   "en": "The world wars and the age of catastrophe"
   },
-  "summary": "1914〜1945年、二つの世界大戦、革命、大恐慌、ファシズムが国際秩序を揺るがした。",
+  "summary": "1914〜1945年（東アジアでは1931年の満州事変から）、二つの世界大戦・ロシア革命・大恐慌・ファシズムと独裁・ジェノサイドが続いた時代。開戦の責任と原因は学説が分かれ（フィッシャー論争、クラーク）、大恐慌の深さは金本位制の伝播と政策の縛りで説明されることが多い。第二次世界大戦の死者は3500万〜6000万人と推計に幅がある。「全体主義」「ファシズム」は定義が論争的な概念である。",
   "domains": [
    "D06",
    "D07"
@@ -3258,15 +3292,23 @@
   "time": {
    "start_ya": 112,
    "end_ya": 81,
-   "label": "1914〜1945年"
+   "label": "1914〜1945年（東アジアは1931年から）"
   },
-  "epistemic": "fact",
+  "epistemic": "debate",
   "confidence": "high",
-  "sources": [],
+  "sources": [
+   "src.jwh1997-hobsbawm-review",
+   "src.mombauer-openlearn-ww1-origins",
+   "src.eichengreen1992-golden-fetters",
+   "src.britannica-ww2-deaths-qa",
+   "src.nids-shoji2019",
+   "src.mitter2013-oxford",
+   "src.vollnhals2006-bpb"
+  ],
   "verification": {
-   "status": "unverified",
-   "date": null,
-   "by": null
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（L0006の主張照合）"
   },
   "target_level": 2,
   "curriculum": [
@@ -3277,6 +3319,11 @@
     "map_version": "1.0",
     "change": "作成",
     "reason": "引き継ぎ資料からの初期投入"
+   },
+   {
+    "map_version": "1.6",
+    "change": "訂正（中）：ラベルを「事実」から「論争」に。アジアの起点（1931・1937年）と大量殺戮を加え、「全体主義」を論争のある概念として扱う",
+    "reason": "原因の説明は学説が分かれ、「全体主義」は定義が論争的。アジアの戦争の起点が抜けていた（品質基準3。Mombauer、Mitter 2013、防衛研究所 2019）"
    }
   ]
  },
@@ -5094,12 +5141,13 @@
   "confidence": "medium",
   "sources": [
    "src.eisenstadt2000",
-   "src.halperin-britannica-development"
+   "src.halperin-britannica-development",
+   "src.jwh1997-hobsbawm-review"
   ],
   "verification": {
    "status": "verified",
-   "date": "2026-11-28",
-   "by": "verifier（L0005の主張照合）"
+   "date": "2026-12-06",
+   "by": "verifier（L0006の主張照合）"
   },
   "target_level": 2,
   "curriculum": [
@@ -5116,6 +5164,11 @@
     "map_version": "1.5",
     "change": "出典登録・深化：「複数の近代」の見方を追加",
     "reason": "Eisenstadt 2000"
+   },
+   {
+    "map_version": "1.6",
+    "change": "深化：20世紀の時代区分（短い20世紀）とその批判の出典を登録",
+    "reason": "Hobsbawm 1994 の書評（JWH 1997）"
    }
   ]
  },
@@ -5208,12 +5261,13 @@
   "sources": [
    "src.weber1919-politik",
    "src.stuurman1995-tilly",
-   "src.osiander2001"
+   "src.osiander2001",
+   "src.un-charter"
   ],
   "verification": {
    "status": "verified",
-   "date": "2026-11-28",
-   "by": "verifier（L0005の主張照合）"
+   "date": "2026-12-06",
+   "by": "verifier（L0006の主張照合）"
   },
   "target_level": 2,
   "curriculum": [
@@ -5230,6 +5284,11 @@
     "map_version": "1.5",
     "change": "出典登録：近代国家の定義と国家形成の理論",
     "reason": "Weber 1919、Tilly（Stuurman 1995）"
+   },
+   {
+    "map_version": "1.6",
+    "change": "深化：国連憲章（拒否権・事務総長の任命）の出典を登録",
+    "reason": "国連憲章（第23・27・97・108条）"
    }
   ]
  },
@@ -9826,7 +9885,9 @@
    "src.notion-general-glossary"
   ],
   "verification": {
-   "status": "unverified"
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（あなたのメモの確認）"
   },
   "target_level": 1,
   "curriculum": [],
@@ -9969,7 +10030,9 @@
    "src.notion-general-glossary"
   ],
   "verification": {
-   "status": "unverified"
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（あなたのメモの確認）"
   },
   "target_level": 1,
   "curriculum": [],
@@ -10614,7 +10677,9 @@
    "src.notion-general-glossary"
   ],
   "verification": {
-   "status": "unverified"
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（あなたのメモの確認）"
   },
   "target_level": 1,
   "curriculum": [],
@@ -10861,7 +10926,9 @@
    "src.notion-general-glossary"
   ],
   "verification": {
-   "status": "unverified"
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（あなたのメモの確認）"
   },
   "target_level": 1,
   "curriculum": [],
@@ -11005,7 +11072,9 @@
    "src.notion-general-glossary"
   ],
   "verification": {
-   "status": "unverified"
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（あなたのメモの確認）"
   },
   "target_level": 1,
   "curriculum": [],
@@ -11040,7 +11109,9 @@
    "src.notion-general-glossary"
   ],
   "verification": {
-   "status": "unverified"
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（あなたのメモの確認）"
   },
   "target_level": 1,
   "curriculum": [],
@@ -13015,7 +13086,9 @@
    "src.notion-general-glossary"
   ],
   "verification": {
-   "status": "unverified"
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（あなたのメモの確認）"
   },
   "target_level": 1,
   "curriculum": [],
@@ -17064,6 +17137,1037 @@
     "map_version": "1.5",
     "change": "作成",
     "reason": "サイクル0005（L0005 近代化と産業革命）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "trm.gen-ee91260ba2",
+  "type": "term",
+  "title": {
+   "ja": "エコーチェンバー（echo chamber）",
+   "en": "Echo chamber"
+  },
+  "summary": "SNSやコミュニティなどで似た意見に繰り返し触れることで、自分の考えが補強され、異なる意見や情報が見えにくくなる現象。意見の似た人同士の交流や、情報の推薦・拡散の仕組みなどが背景になる。",
+  "domains": [
+   "D07"
+  ],
+  "level": 4,
+  "parent": "thm.world-history",
+  "time": null,
+  "epistemic": "fact",
+  "confidence": "medium",
+  "sources": [
+   "src.notion-general-glossary"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（あなたのメモの確認）"
+  },
+  "target_level": 1,
+  "curriculum": [],
+  "origin": "user-note",
+  "glossary": "general",
+  "note_kind": "term",
+  "history": [
+   {
+    "map_version": "1.5",
+    "change": "取り込み",
+    "reason": "あなたのNotionメモから（2026-12-05、DOC-01 F11）"
+   }
+  ]
+ },
+ {
+  "id": "evt.wwi",
+  "type": "event",
+  "title": {
+   "ja": "第一次世界大戦",
+   "en": "First World War"
+  },
+  "summary": "1914〜1918年。開戦の責任は、ドイツの意図を重視するフィッシャーから、同盟ブロックの硬直とバルカンの連鎖を描くクラークまで学説が分かれる。国家が生産・労働・物価・情報を管理する総力戦となり、軍人の死者は約850万人、民間人は約1300万人（1918年のインフルエンザの死を含む大まかな推計）。英領インドの約140万人、中国人労働者約14万人以上も動員され、オスマン帝国ではアルメニア人のジェノサイドが起きた。",
+  "domains": [
+   "D07",
+   "D06"
+  ],
+  "level": 3,
+  "parent": "evt.world-wars",
+  "time": {
+   "start_ya": 112,
+   "end_ya": 108,
+   "label": "1914〜1918年"
+  },
+  "epistemic": "debate",
+  "confidence": "high",
+  "sources": [
+   "src.mombauer-openlearn-ww1-origins",
+   "src.purdue2012-sleepwalkers-review",
+   "src.britannica-20c-ir-mobilization",
+   "src.britannica-ww1-casualties",
+   "src.nam-indian-army-ww1",
+   "src.calvo-bao2015-clc",
+   "src.ushmm-armenian-genocide"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（L0006の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S06"
+  ],
+  "history": [
+   {
+    "map_version": "1.6",
+    "change": "作成",
+    "reason": "サイクル0006（L0006 20世紀と現代）の確認済みの主張から"
+   }
+  ],
+  "perspectives": [
+   {
+    "label": "ドイツの意図（フィッシャー）",
+    "view": "ドイツが主な責任を負い、意図的に戦争を始めた。",
+    "sources": [
+     "src.mombauer-openlearn-ww1-origins"
+    ]
+   },
+   {
+    "label": "連鎖と夢遊病（クラーク）",
+    "view": "同盟ブロックの硬直とバルカンのナショナリズムの中で、ばらばらの意思決定が連鎖した。一国の犯人探しを退ける。",
+    "sources": [
+     "src.purdue2012-sleepwalkers-review"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "evt.russian-revolution",
+  "type": "event",
+  "title": {
+   "ja": "ロシア革命とソ連の成立",
+   "en": "Russian Revolution and the formation of the USSR"
+  },
+  "summary": "1917年2月（新暦3月）の革命で帝政が倒れ、10月（新暦11月）にボリシェヴィキが権力を握った。憲法制定議会選挙で約24%にとどまったボリシェヴィキは1918年1月に議会を閉鎖し、他党を禁じた。ソ連は1922年12月30日に四つの共和国の宣言と連邦条約で成立し、条約は各共和国の離脱の自由を定めた。",
+  "domains": [
+   "D06",
+   "D07"
+  ],
+  "level": 3,
+  "parent": "evt.world-wars",
+  "time": {
+   "start_ya": 109,
+   "end_ya": 104,
+   "label": "1917〜1922年"
+  },
+  "epistemic": "fact",
+  "confidence": "high",
+  "sources": [
+   "src.britannica-russian-revolution",
+   "src.britannica-soviet-lenin",
+   "src.msu-seventeen-moments-1922"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（L0006の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S06"
+  ],
+  "history": [
+   {
+    "map_version": "1.6",
+    "change": "作成",
+    "reason": "サイクル0006（L0006 20世紀と現代）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "evt.great-depression",
+  "type": "event",
+  "title": {
+   "ja": "大恐慌と金本位制",
+   "en": "Great Depression and the gold standard"
+  },
+  "summary": "1929年に始まった世界的な不況。有力な説明では、第一次世界大戦後の金本位制が米国の衝撃を各国に伝えて増幅し、銀行危機を止める政策を縛り、金本位制を離れた国から回復した（アイケングリーン）。米国では1930〜33年に貨幣量が30%近く減った。キンドルバーガーは「安定させる国」の不在を重視した。米独の失業率は約25%に達し、恐慌とナチの台頭の関係は投票行動の研究で論じられている。",
+  "domains": [
+   "D05",
+   "D06"
+  ],
+  "level": 3,
+  "parent": "evt.world-wars",
+  "time": {
+   "start_ya": 97,
+   "end_ya": 87,
+   "label": "1929〜1930年代"
+  },
+  "epistemic": "theory",
+  "confidence": "high",
+  "sources": [
+   "src.eichengreen1992-golden-fetters",
+   "src.eichengreen-sachs1985",
+   "src.fedhistory-great-depression",
+   "src.bernanke1995",
+   "src.eichengreen-delong2012-kindleberger",
+   "src.mathy2026-mlr",
+   "src.ghdi-depression-germany",
+   "src.gordon2008-economics-ww2",
+   "src.king2008-hitler-voting"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（L0006の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S06"
+  ],
+  "history": [
+   {
+    "map_version": "1.6",
+    "change": "作成",
+    "reason": "サイクル0006（L0006 20世紀と現代）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "con.fascism-totalitarianism",
+  "type": "concept",
+  "title": {
+   "ja": "ファシズムと全体主義：概念と論争",
+   "en": "Fascism and totalitarianism"
+  },
+  "summary": "「全体主義」は1920年代のイタリアで生まれた語で、フリードリヒとブレジンスキーの特徴の一覧（公式イデオロギー、単一政党、テロル、メディアと武器の独占、経済の中央統制）やアーレントの理論で知られるが、静的すぎる・協力や内部の混乱が見えないと批判され、ソ連研究では全体主義学派と修正派が対立した。ファシズムにも広く受け入れられた定義はなく、1930年代の日本をファシズムと呼ぶかも論争がある。",
+  "domains": [
+   "D06",
+   "D08"
+  ],
+  "level": 3,
+  "parent": "evt.world-wars",
+  "time": {
+   "start_ya": 104,
+   "end_ya": 73,
+   "label": "1920年代〜1950年代"
+  },
+  "epistemic": "debate",
+  "confidence": "high",
+  "sources": [
+   "src.vollnhals2006-bpb",
+   "src.britannica-totalitarianism-summary",
+   "src.sep-arendt",
+   "src.britannica-fascism-characteristics",
+   "src.crex-what-is-fascism",
+   "src.wilson1968-japanese-fascism",
+   "src.markevich2021-famine",
+   "src.hahn1998-hoover-terror",
+   "src.chronicle2004-coldwar"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（L0006の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S06"
+  ],
+  "history": [
+   {
+    "map_version": "1.6",
+    "change": "作成",
+    "reason": "サイクル0006（L0006 20世紀と現代）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "evt.wwii",
+  "type": "event",
+  "title": {
+   "ja": "第二次世界大戦とアジア・太平洋戦争",
+   "en": "Second World War and the Asia-Pacific War"
+  },
+  "summary": "ヨーロッパでは1939〜1945年、東アジアでは1937年（満州事変からは1931年）〜1945年。死者は3500万〜6000万人と推計に幅があり、ソ連は人口収支法で2600万〜2700万人、日本は約310万人。南京事件、慰安婦、ベンガル飢饉（1943）、植民地兵の扱いなど、戦場の外と勝者の側の植民地の経験も含む。呼び方（大東亜戦争・太平洋戦争・十五年戦争・アジア太平洋戦争）は範囲の見方と結びついて分かれている。",
+  "domains": [
+   "D07",
+   "D06"
+  ],
+  "level": 3,
+  "parent": "evt.world-wars",
+  "time": {
+   "start_ya": 89,
+   "end_ya": 81,
+   "label": "1937〜1945年（欧州は1939年から）",
+   "uncertainty": "起点は1931・1937・1939・1941年と見方で異なる"
+  },
+  "epistemic": "fact",
+  "confidence": "high",
+  "sources": [
+   "src.britannica-ww2-deaths-qa",
+   "src.nww2m-deaths",
+   "src.harrison2017-soviet-war-dead",
+   "src.britannica-mukden",
+   "src.britannica-sino-japanese-war",
+   "src.nids-shoji2019",
+   "src.mitter2013-oxford",
+   "src.mofa-jc-history-2010",
+   "src.mofa-history-qa",
+   "src.mofa-kono-1993",
+   "src.mhlw-2022-ikotsu",
+   "src.aljazeera2019-bengal",
+   "src.aljazeera2024-thiaroye"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（L0006の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S06"
+  ],
+  "history": [
+   {
+    "map_version": "1.6",
+    "change": "作成",
+    "reason": "サイクル0006（L0006 20世紀と現代）の確認済みの主張から"
+   }
+  ],
+  "perspectives": [
+   {
+    "label": "中国から見た大戦",
+    "view": "アジアの大戦は1937年から数えるべきで、日本が中国を屈服させられなかったことがアジアの戦争の中心的な要因だった（ミッター）。",
+    "sources": [
+     "src.mitter2013-oxford"
+    ]
+   },
+   {
+    "label": "記憶の三つの語り",
+    "view": "日本の戦争の記憶は「戦死した英雄」「悲劇の被害者」「加害者」の三つの語りに分かれる（橋本明子）。",
+    "sources": [
+     "src.seaton2018-long-defeat"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "evt.holocaust",
+  "type": "event",
+  "title": {
+   "ja": "ホロコーストとジェノサイドの概念",
+   "en": "The Holocaust and the concept of genocide"
+  },
+  "summary": "ナチ・ドイツとその協力者によるヨーロッパのユダヤ人の組織的な殺害。犠牲者は約600万人（USHMM。絶滅収容所で約270万人、大量射殺で約200万人など）で、ロマ、障害者、ソ連軍捕虜、ポーランド人なども迫害された。決定の過程は意図派と機能派の論争を経て総合に向かった。レムキンが1944年に作った「ジェノサイド」の語は、1948年のジェノサイド条約になったが、その定義の狭さは批判されている。",
+  "domains": [
+   "D07",
+   "D08"
+  ],
+  "level": 3,
+  "parent": "evt.world-wars",
+  "time": {
+   "start_ya": 85,
+   "end_ya": 81,
+   "label": "1941〜1945年（迫害は1933年から）"
+  },
+  "epistemic": "fact",
+  "confidence": "high",
+  "sources": [
+   "src.ushmm-victim-numbers",
+   "src.yadvashem-mommsen-1997",
+   "src.ushmm-lemkin",
+   "src.schabas2008-un-avl-genocide",
+   "src.lawson-bloodlands-review",
+   "src.gerwarth-malinowski2009"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（L0006の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S06"
+  ],
+  "history": [
+   {
+    "map_version": "1.6",
+    "change": "作成",
+    "reason": "サイクル0006（L0006 20世紀と現代）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "evt.nuclear-weapons",
+  "type": "event",
+  "title": {
+   "ja": "原子爆弾と核抑止",
+   "en": "Atomic bombs and nuclear deterrence"
+  },
+  "summary": "米国のマンハッタン計画（1942〜、最盛期13万人、約22億ドル）で開発され、1945年8月6日に広島、9日に長崎に投下された。広島では1945年末までに約14万人、長崎では73,884人が死亡したと推定される。投下が必要だったか、ソ連参戦との比重、道徳的に正当化できるかは論争が続く。戦後の大国間の平和を核抑止に帰す通説にも、核兵器は本質的に無関係だったという異論（ミュラー）がある。",
+  "domains": [
+   "D06",
+   "D04"
+  ],
+  "level": 3,
+  "parent": "evt.world-wars",
+  "time": {
+   "start_ya": 84,
+   "end_ya": 81,
+   "label": "1942〜1945年（核の時代は現在まで）"
+  },
+  "epistemic": "debate",
+  "confidence": "high",
+  "sources": [
+   "src.doe-manhattan-project",
+   "src.hiroshima-city-faq",
+   "src.hiroshima-city-1-2km",
+   "src.nagasaki-city-damage",
+   "src.nsarchive-ebb162",
+   "src.walker2005-newman-review",
+   "src.mueller1988"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（L0006の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S06"
+  ],
+  "history": [
+   {
+    "map_version": "1.6",
+    "change": "作成",
+    "reason": "サイクル0006（L0006 20世紀と現代）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "con.postwar-institutions",
+  "type": "concept",
+  "title": {
+   "ja": "国際連盟・国際連合・ブレトンウッズ体制",
+   "en": "League of Nations, United Nations and Bretton Woods"
+  },
+  "summary": "国際連盟（1920）は米国の不参加で弱まった。国連（1945）は連合国の同盟から作られ、憲章は常任理事国の拒否権（第27条3項）とその改正への拒否（第108条）を書き込み、事務総長は安保理の勧告で総会が任命する（第97条）。ブレトンウッズ会議（1944）はIMFと世界銀行を作り、GATTが貿易を律した（1995年にWTO）。理想と大国の妥協から作られ、新独立国によって作り変えられていった。",
+  "domains": [
+   "D06",
+   "D05"
+  ],
+  "level": 3,
+  "parent": "thm.state-order",
+  "time": {
+   "start_ya": 82,
+   "end_ya": null,
+   "label": "1944〜1945年〜現在"
+  },
+  "epistemic": "fact",
+  "confidence": "high",
+  "sources": [
+   "src.state-history-league",
+   "src.state-history-un1945",
+   "src.un-charter",
+   "src.fp2010-mazower",
+   "src.scr-veto",
+   "src.ungeneva2022-veto-initiative",
+   "src.state-history-bretton-woods",
+   "src.imf-timeline",
+   "src.imf-quotas",
+   "src.uwaterloo2014-helleiner",
+   "src.consilium-schuman",
+   "src.europarl-maastricht"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（L0006の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S06"
+  ],
+  "history": [
+   {
+    "map_version": "1.6",
+    "change": "作成",
+    "reason": "サイクル0006（L0006 20世紀と現代）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "con.human-rights",
+  "type": "concept",
+  "title": {
+   "ja": "世界人権宣言と国際人権",
+   "en": "Universal Declaration and international human rights"
+  },
+  "summary": "世界人権宣言は1948年12月10日に国連総会で採択された（反対なし、8か国棄権）。法的拘束力はないが、1966年の二つの国際人権規約につながった。起草には中国・レバノン・チリ・インドなど多様な地域の人々が加わった。人権が運動・外交の言葉として力を持ったのは1970年代だとする説（モイン）と、それ以前の系譜を重視する批判がある。",
+  "domains": [
+   "D06",
+   "D08"
+  ],
+  "level": 3,
+  "parent": "thm.state-order",
+  "time": {
+   "start_ya": 78,
+   "end_ya": null,
+   "label": "1948年〜"
+  },
+  "epistemic": "fact",
+  "confidence": "high",
+  "sources": [
+   "src.un-udhr-history",
+   "src.britannica-udhr",
+   "src.dhl-udhr-drafting",
+   "src.un-udhr-women",
+   "src.bass2010-moyn"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（L0006の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S06"
+  ],
+  "history": [
+   {
+    "map_version": "1.6",
+    "change": "作成",
+    "reason": "サイクル0006（L0006 20世紀と現代）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "evt.decolonization",
+  "type": "event",
+  "title": {
+   "ja": "脱植民地化",
+   "en": "Decolonization"
+  },
+  "summary": "第二次世界大戦後、アジア・アフリカの植民地が独立した過程。分離と大量の移動を伴った型（英領インド1947。死者の推計は20万〜150万人と幅が大きい）、戦争になった型（インドネシア、アルジェリア、ケニア）、交渉が中心の型（1960年「アフリカの年」）がある。国連総会決議1514（1960）が独立を権利とし、バンドン会議（1955）と非同盟運動（1961）は大国の陣営に属さない立場を打ち出した。",
+  "domains": [
+   "D06",
+   "D07"
+  ],
+  "level": 3,
+  "parent": "thm.state-order",
+  "time": {
+   "start_ya": 81,
+   "end_ya": 51,
+   "label": "1945年〜1970年代"
+  },
+  "epistemic": "fact",
+  "confidence": "high",
+  "sources": [
+   "src.wpf-india-partition",
+   "src.leiden2022-indonesia",
+   "src.britannica-algerian-war",
+   "src.govuk2013-maumau",
+   "src.africarenewal-wind-of-change",
+   "src.un-res1514",
+   "src.worldjpn-bandung1955",
+   "src.britannica-nonaligned-movement",
+   "src.acharya2014-norm-makers",
+   "src.getachew2019"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（L0006の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S06"
+  ],
+  "history": [
+   {
+    "map_version": "1.6",
+    "change": "作成",
+    "reason": "サイクル0006（L0006 20世紀と現代）の確認済みの主張から"
+   }
+  ],
+  "perspectives": [
+   {
+    "label": "世界を作り直す試み",
+    "view": "反植民地の指導者たちは国民国家を作るだけでなく、平等な世界秩序そのものを作り直そうとした（ゲタチュウ）。",
+    "sources": [
+     "src.getachew2019"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "evt.chinese-revolution",
+  "type": "event",
+  "title": {
+   "ja": "中国革命と毛沢東期",
+   "en": "Chinese Revolution and the Mao era"
+  },
+  "summary": "1949年10月1日、毛沢東が中華人民共和国の成立を宣言した。大躍進（1958〜62）に伴う飢饉の超過死亡は、専門家の推計で1800万〜3250万人、より高い推計もあり、原因は政策（過大な穀物の徴発と軌道修正の失敗）にあるとされる。同じ時期に平均寿命は記録に残る最速級の伸びを示し、その基盤に就学と公衆衛生の拡大があったとする研究もある。",
+  "domains": [
+   "D06",
+   "D07"
+  ],
+  "level": 3,
+  "parent": "evt.cold-war",
+  "time": {
+   "start_ya": 77,
+   "end_ya": 50,
+   "label": "1949〜1976年"
+  },
+  "epistemic": "debate",
+  "confidence": "high",
+  "sources": [
+   "src.state-history-chinese-rev",
+   "src.ograda2011-great-leap",
+   "src.scott2012-lrb-tombstone",
+   "src.babiarz2015"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（L0006の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S06"
+  ],
+  "history": [
+   {
+    "map_version": "1.6",
+    "change": "作成",
+    "reason": "サイクル0006（L0006 20世紀と現代）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "evt.end-of-cold-war",
+  "type": "event",
+  "title": {
+   "ja": "冷戦の終わりとソ連の解体",
+   "en": "End of the Cold War and the Soviet collapse"
+  },
+  "summary": "1989年11月にベルリンの壁が崩れ、東欧の共産党支配が倒れ、1991年12月25日にゴルバチョフが辞任してソ連は解体した。原因は、レーガンの圧力、米ソ首脳の信頼、ゴルバチョフの新思考、ドイツ問題、対外債務、市民運動と人権ネットワーク、偶然などで説明が分かれ、「1989年に決まった結末はなかった」とされる。",
+  "domains": [
+   "D06",
+   "D07"
+  ],
+  "level": 3,
+  "parent": "evt.cold-war",
+  "time": {
+   "start_ya": 37,
+   "end_ya": 35,
+   "label": "1989〜1991年"
+  },
+  "epistemic": "debate",
+  "confidence": "high",
+  "sources": [
+   "src.state-history-soviet-collapse",
+   "src.kalinovsky2018"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（L0006の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S06"
+  ],
+  "history": [
+   {
+    "map_version": "1.6",
+    "change": "作成",
+    "reason": "サイクル0006（L0006 20世紀と現代）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "evt.japan-postwar",
+  "type": "event",
+  "title": {
+   "ja": "日本の占領改革と高度経済成長",
+   "en": "Occupation reforms and high-speed growth in Japan"
+  },
+  "summary": "占領期（1945〜52）に農地改革（自作地が約60%から約90%へ）・財閥解体・労働改革・日本国憲法（1947年施行）が行われ、1947年末ごろから復興優先の「逆コース」に転じた。実質成長率は1956〜73年度に年平均約9.1%。原因は発展指向型国家（通産省）説、市場重視説、基礎条件を重視する世界銀行の見方、朝鮮特需など国際環境を重視する見方で分かれる。水俣病などの公害を伴った。",
+  "domains": [
+   "D05",
+   "D07",
+   "D06"
+  ],
+  "level": 3,
+  "parent": "thm.modernity",
+  "time": {
+   "start_ya": 81,
+   "end_ya": 53,
+   "label": "1945〜1973年"
+  },
+  "epistemic": "fact",
+  "confidence": "high",
+  "sources": [
+   "src.state-japan-reconstruction",
+   "src.archives-nochi-kaikaku",
+   "src.ndl-kenpo",
+   "src.cao-sna-longterm",
+   "src.econlib-myth-miti",
+   "src.wb1993-east-asian-miracle",
+   "src.epa1954-whitepaper",
+   "src.broadberry-fukao-settsu",
+   "src.nimd-minamata"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（L0006の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S06"
+  ],
+  "history": [
+   {
+    "map_version": "1.6",
+    "change": "作成",
+    "reason": "サイクル0006（L0006 20世紀と現代）の確認済みの主張から"
+   }
+  ],
+  "perspectives": [
+   {
+    "label": "発展指向型国家",
+    "view": "通産省の産業政策が成長を導いた（ジョンソン 1982）。",
+    "sources": [
+     "src.econlib-myth-miti"
+    ]
+   },
+   {
+    "label": "冷戦の産物",
+    "view": "朝鮮戦争の特需が外貨を支え、輸入超過を続けることを可能にした（1954年の経済白書）。",
+    "sources": [
+     "src.epa1954-whitepaper"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "con.welfare-state",
+  "type": "concept",
+  "title": {
+   "ja": "黄金時代・福祉国家と1970年代の転換",
+   "en": "The golden age, welfare states and the 1970s turn"
+  },
+  "summary": "1950〜73年、世界の一人あたりGDPは年3%近く伸びた（マディソン）が、1974〜89年に加速したのはアジアだけだった。福祉国家はベヴァリッジ報告（1942）などから広がり、エスピン＝アンデルセンは三つの型に分けたが、ジェンダー・南欧・東アジア・人種の線引き（米国の社会保障の職種除外など）が批判されている。1971年の金・ドル交換停止、1973・79年の石油危機とスタグフレーションを経て、新自由主義的な政策が広がり、南の国は債務危機（中南米の「失われた10年」）に入った。",
+  "domains": [
+   "D05",
+   "D06"
+  ],
+  "level": 3,
+  "parent": "thm.economy",
+  "time": {
+   "start_ya": 81,
+   "end_ya": 36,
+   "label": "1945年〜1980年代"
+  },
+  "epistemic": "theory",
+  "confidence": "medium",
+  "sources": [
+   "src.maddison2001-oecd",
+   "src.rba-rdp9507",
+   "src.vonyo2008",
+   "src.tna-beveridge",
+   "src.eikemo-bambra2008",
+   "src.dewitt2010-ssa",
+   "src.katznelson2005",
+   "src.hlb-gastarbeiter",
+   "src.state-nixon-shock",
+   "src.state-oil-embargo",
+   "src.frb-great-inflation",
+   "src.canenc-neoliberalism",
+   "src.imf-ostry2016",
+   "src.cepal-1980s"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（L0006の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S06"
+  ],
+  "history": [
+   {
+    "map_version": "1.6",
+    "change": "作成",
+    "reason": "サイクル0006（L0006 20世紀と現代）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "evt.china-reform",
+  "type": "event",
+  "title": {
+   "ja": "中国の改革開放",
+   "en": "China's reform and opening-up"
+  },
+  "summary": "1978年から、農家生産請負制・郷鎮企業・経済特区（1980）・二重価格制・地域で試してから広げる漸進主義で進んだ改革。世界銀行と中国政府の報告（2022）では、40年で約8億人（1日1.90ドル、2011年PPP）が極度の貧困から抜け、世界の削減の約4分の3を占めた。毛沢東期の保健・教育の基盤や、格差・環境の問題とあわせて評価する必要がある。",
+  "domains": [
+   "D05",
+   "D06"
+  ],
+  "level": 3,
+  "parent": "evt.globalization",
+  "time": {
+   "start_ya": 48,
+   "end_ya": null,
+   "label": "1978年〜"
+  },
+  "epistemic": "fact",
+  "confidence": "high",
+  "sources": [
+   "src.wb-hofman2018",
+   "src.wb-china-poverty2022",
+   "src.babiarz2015"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（L0006の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S06"
+  ],
+  "history": [
+   {
+    "map_version": "1.6",
+    "change": "作成",
+    "reason": "サイクル0006（L0006 20世紀と現代）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "con.global-inequality",
+  "type": "concept",
+  "title": {
+   "ja": "世界の格差と貧困の測り方",
+   "en": "Global inequality and poverty measurement"
+  },
+  "summary": "1988〜2008年の世界の所得の伸びは「エレファント・カーブ」を描き（ラクナー＝ミラノヴィッチ）、その形は国の構成や中国の扱いに左右されると批判された。世界の格差のうち国家間の部分は1980年の55%超から2020年の約30%に下がり、格差の主な源は国内に移った。極度の貧困の割合は1950年の約60%から2025年の約10%に下がったが、貧困線（2025年に1日3.00ドルへ改定）の選び方で人数の印象は大きく変わる。",
+  "domains": [
+   "D05",
+   "D10"
+  ],
+  "level": 3,
+  "parent": "evt.globalization",
+  "time": {
+   "start_ya": 46,
+   "end_ya": null,
+   "label": "1980年代〜現在"
+  },
+  "epistemic": "debate",
+  "confidence": "high",
+  "sources": [
+   "src.lakner-milanovic2016",
+   "src.corlett2016",
+   "src.kharas-seidel2018",
+   "src.wir2022-ch2",
+   "src.wb-povlines2025",
+   "src.wb-pov-update-2026-09",
+   "src.wb-lakner-baah2026",
+   "src.hickel2019"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（L0006の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S06"
+  ],
+  "history": [
+   {
+    "map_version": "1.6",
+    "change": "作成",
+    "reason": "サイクル0006（L0006 20世紀と現代）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "con.great-acceleration",
+  "type": "concept",
+  "title": {
+   "ja": "大加速と人新世の議論",
+   "en": "The Great Acceleration and the Anthropocene debate"
+  },
+  "summary": "1950年頃から、人口・GDP・エネルギー・肥料などの人間活動の指標と、CO₂濃度・地表温度などの地球システムの指標がそろって急上昇した（ステフェンら 2015）。影響の多くは豊かな国の消費による。人新世を正式な地質年代とする提案（始まり1952年）は2024年3月に国際地質科学連合の小委員会で否決された。「人類」を主語にする語りが内部の不平等を隠すという批判もある。",
+  "domains": [
+   "D10",
+   "D03"
+  ],
+  "level": 3,
+  "parent": "thm.modernity",
+  "time": {
+   "start_ya": 76,
+   "end_ya": null,
+   "label": "1950年頃〜"
+  },
+  "epistemic": "theory",
+  "confidence": "high",
+  "sources": [
+   "src.steffen2015",
+   "src.smithsonian-anthropocene2024",
+   "src.malm-hornborg2014"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（L0006の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S06"
+  ],
+  "history": [
+   {
+    "map_version": "1.6",
+    "change": "作成",
+    "reason": "サイクル0006（L0006 20世紀と現代）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "con.demographic-transition",
+  "type": "concept",
+  "title": {
+   "ja": "人口転換・寿命の延び・緑の革命",
+   "en": "Demographic transition, longevity and the Green Revolution"
+  },
+  "summary": "死亡率が先に下がり出生率が遅れて下がる人口転換により、世界の合計特殊出生率は1960年代の約5から2024年の2.25に下がった。世界の平均寿命は1900年の約32歳（推計）から2023年の約73歳に延びた。短稈小麦などの高収量品種による緑の革命で途上国の穀物生産は50年でおよそ3倍になったが、水・土壌・単作化・アフリカでの普及の遅れなどの限界が指摘されている。",
+  "domains": [
+   "D10",
+   "D03"
+  ],
+  "level": 3,
+  "parent": "thm.modernity",
+  "time": {
+   "start_ya": 76,
+   "end_ya": null,
+   "label": "20世紀後半〜"
+  },
+  "epistemic": "theory",
+  "confidence": "high",
+  "sources": [
+   "src.owid-demographic-transition",
+   "src.owid-life-expectancy",
+   "src.nobel-borlaug1970",
+   "src.pingali2012"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（L0006の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S06"
+  ],
+  "history": [
+   {
+    "map_version": "1.6",
+    "change": "作成",
+    "reason": "サイクル0006（L0006 20世紀と現代）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "evt.integrated-circuit",
+  "type": "event",
+  "title": {
+   "ja": "トランジスタ・集積回路とムーアの法則",
+   "en": "Transistor, integrated circuit and Moore's law"
+  },
+  "summary": "1947年12月にベル研究所でトランジスタによる増幅が実現し、1958年にキルビー、1959年にノイスが集積回路を作り、1971年にマイクロプロセッサが登場した。ムーアは1965年に1チップの部品数が毎年倍になると予測し、1975年に2年ごとに改めた。「ムーアの法則」は自然法則ではなく、業界が目標として追いかけた経験則である。",
+  "domains": [
+   "D04",
+   "D02"
+  ],
+  "level": 3,
+  "parent": "evt.digital-revolution",
+  "time": {
+   "start_ya": 79,
+   "end_ya": 51,
+   "label": "1947〜1975年"
+  },
+  "epistemic": "fact",
+  "confidence": "high",
+  "sources": [
+   "src.chm-silicon-engine",
+   "src.chm-moore1965"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（L0006の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S06"
+  ],
+  "history": [
+   {
+    "map_version": "1.6",
+    "change": "作成",
+    "reason": "サイクル0006（L0006 20世紀と現代）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "evt.internet",
+  "type": "event",
+  "title": {
+   "ja": "インターネットとウェブ",
+   "en": "The Internet and the World Wide Web"
+  },
+  "summary": "1969年にARPANETが始まり、1983年1月1日にTCP/IPへ切り替わり、1995年に基幹網が商用に移った。1989年にCERNのバーナーズ＝リーがウェブを提案し、1993年にソフトウェアが無償で公開された。ARPANETが核戦争に耐えるために作られたという話は当事者が「誤った噂」と否定している。2026年の利用者は世界人口の76%（約63億人）。",
+  "domains": [
+   "D04",
+   "D10"
+  ],
+  "level": 3,
+  "parent": "evt.digital-revolution",
+  "time": {
+   "start_ya": 57,
+   "end_ya": null,
+   "label": "1969年〜"
+  },
+  "epistemic": "fact",
+  "confidence": "high",
+  "sources": [
+   "src.isoc-brief-history",
+   "src.chm-pouzin",
+   "src.cern-short-history-web",
+   "src.apple-iphone2007",
+   "src.itu-ff2026"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-06",
+   "by": "verifier（L0006の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S06"
+  ],
+  "history": [
+   {
+    "map_version": "1.6",
+    "change": "作成",
+    "reason": "サイクル0006（L0006 20世紀と現代）の確認済みの主張から"
    }
   ]
  }
