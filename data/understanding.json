@@ -1361,6 +1361,174 @@
    "history": [],
    "next_review": null,
    "recheck": false
+  },
+  "evt.world-wars": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.wwi": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.russian-revolution": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.great-depression": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "con.fascism-totalitarianism": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.wwii": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.holocaust": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.nuclear-weapons": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "con.postwar-institutions": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "con.human-rights": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.decolonization": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.cold-war": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.chinese-revolution": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.end-of-cold-war": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.japan-postwar": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "con.welfare-state": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.china-reform": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.globalization": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "con.global-inequality": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "con.great-acceleration": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "con.demographic-transition": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.digital-revolution": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.integrated-circuit": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.internet": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
   }
  }
 }
