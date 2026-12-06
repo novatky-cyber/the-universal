@@ -18,6 +18,16 @@ def run(name, args):
     return r.returncode == 0
 
 
+def check_site():
+    """T-12：GitHub Pages を Jekyll の変換なしで配信するための .nojekyll（ADR-0007）。"""
+    print("\n=== T-12 サイトの配信設定 ===", flush=True)
+    if (ROOT / ".nojekyll").is_file():
+        print("OK    .nojekyll がある")
+        return True
+    print("ERROR [T-12] ルートに .nojekyll がない：Pages が Jekyll で変換し、原稿の {{ で公開が止まる（ADR-0007）")
+    return False
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--cycle")
@@ -25,6 +35,7 @@ def main():
     a = ap.parse_args()
     ok = run("T-01〜T-05・T-11 データ検証", ["validate.py"])
     ok &= run("T-06 ビューア用データ", ["build_viewer_data.py"])
+    ok &= check_site()
     cyc = a.cycle
     if not cyc:
         n = load("state.json")["cycle"]
