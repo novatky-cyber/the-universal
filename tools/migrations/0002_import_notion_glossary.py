@@ -35,6 +35,7 @@ EXCLUDE = {
     "123b5dd45d3d25a5": "privacy",
     "d8b710aaad42a74d": "privacy",
     "4f34322c263249f9": "privacy",
+    "3c5d21d303ae1368": "news-snapshot",  # 2026-12-27 確認：日付つきの総合リサーチ（時点の速報）
 }
 
 # 用語集 → 出典ID（資料にも glossary 属性を持たせ、ビューアと検査はそれを使う）

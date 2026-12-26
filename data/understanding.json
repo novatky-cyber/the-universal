@@ -1529,6 +1529,272 @@
    "history": [],
    "next_review": null,
    "recheck": false
+  },
+  "thm.ai-history": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.mechanical-calculation": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.computation-theory": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.turing-1950": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.artificial-neurons": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.dartmouth": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "con.symbolic-and-statistical-ai": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.ai-winters": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "con.expert-systems": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.fifth-generation": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "con.statistical-nlp": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.backpropagation": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.imagenet-alexnet": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.alphago": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.deep-learning": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.transformer": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.pretrained-lm": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "con.llm": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "con.scaling-laws": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "con.rlhf": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.chatgpt": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "con.compute-concentration": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "con.gpu-compute": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "con.ai-investment": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "con.big-data": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "con.reasoning-models": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "evt.agents-multimodal": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "con.hallucination": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "thm.mind": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "q.human-vs-ai-intelligence": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "con.understanding-debate": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "q.ai-vs-past-revolutions": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "thm.ai-economy": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "thm.ai-governance": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "con.ai-regulation": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "con.ai-copyright": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "con.chip-export-controls": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
+  },
+  "con.ai-energy-demand": {
+   "level": 0,
+   "status": "presented",
+   "history": [],
+   "next_review": null,
+   "recheck": false
   }
  }
 }
