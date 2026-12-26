@@ -47,7 +47,7 @@
    "ja": "AIと電力需要",
    "en": "AI & electricity demand"
   },
-  "summary": "AIの利用拡大はデータセンターの電力需要を増やし、電力供給やコストが制約になり得る。",
+  "summary": "世界のデータセンターの電力消費は2024年に約415TWh（世界の約1.5%）、2025年に485TWh（AI向けは前年比50%増）と推計され、2030年に約950TWh（約3%）へ倍増する見通し（IEA）。送電網への接続、許認可、先端チップ、ガスタービンなどの供給制約が伸びの速さを左右する。地域に集中するため局所的な影響は大きい。水の使用の推計もあるが幅が大きい。",
   "domains": [
    "D10",
    "D05",
@@ -63,22 +63,32 @@
   "epistemic": "theory",
   "confidence": "medium",
   "sources": [
+   "src.c7-r2-30",
+   "src.c7-r2-21",
+   "src.c7-r2-21-b",
+   "src.c7-c-16",
    "src.iea-energy-ai"
   ],
   "verification": {
-   "status": "pending",
-   "date": null,
-   "by": null
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
   },
   "target_level": 2,
   "curriculum": [
-   "P02-S02"
+   "P02-S02",
+   "P01-S07"
   ],
   "history": [
    {
     "map_version": "1.0",
     "change": "作成",
     "reason": "引き継ぎ資料からの初期投入"
+   },
+   {
+    "map_version": "1.7",
+    "change": "訂正（中）：数値を追加",
+    "reason": "数値がなかった。IEA の推計を追加し、制約が送電網・許認可・チップなどで現実化しつつあることを追記（R2、L0007）"
    }
   ]
  },
@@ -161,7 +171,7 @@
    "ja": "大規模データ",
    "en": "Large-scale data"
   },
-  "summary": "インターネットの普及で蓄積された大量のデータが、機械学習の学習材料になった。",
+  "summary": "インターネットの普及で蓄積された大量の文章や画像が、機械学習の学習材料になった。非営利団体 Common Crawl は2008年からウェブを収集・公開しているが、そのデータは英語に偏っていると自ら認めている。人間が書いた公開テキストは2026〜2032年に使い切るという予測もある（Epoch AI 2024）。",
   "domains": [
    "D04",
    "D02"
@@ -171,21 +181,31 @@
   "time": null,
   "epistemic": "fact",
   "confidence": "high",
-  "sources": [],
+  "sources": [
+   "src.c7-r2-22",
+   "src.c7-c-09",
+   "src.c7-r2-23"
+  ],
   "verification": {
-   "status": "unverified",
-   "date": null,
-   "by": null
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
   },
   "target_level": 3,
   "curriculum": [
-   "P02-S03"
+   "P02-S03",
+   "P01-S07"
   ],
   "history": [
    {
     "map_version": "1.0",
     "change": "作成",
     "reason": "引き継ぎ資料からの初期投入"
+   },
+   {
+    "map_version": "1.7",
+    "change": "出典を登録し、偏りと枯渇の予測を追加",
+    "reason": "出典なし。データの言語的偏りと枯渇の予測が抜けていた（R2・C-09、L0007）"
    }
   ]
  },
@@ -451,7 +471,7 @@
    "ja": "学問ごとの証拠と方法の違い",
    "en": "Evidence across disciplines"
   },
-  "summary": "形式科学・自然科学・歴史学・社会科学・哲学・芸術研究では、証拠と検証の方法が異なる。",
+  "summary": "学問は対象だけでなく、証拠と確かめ方で違う。形式科学は証明（実践は非形式的な部分を含む）、自然科学は観測・実験・数理モデル（方法は多元的）、歴史学は史料からの間接的な推論、社会科学は統計・因果推論と解釈（自然主義と解釈主義の論争）、哲学は概念分析と論証、芸術研究は作品分析と批評。",
   "domains": [
    "D08"
   ],
@@ -460,22 +480,33 @@
   "time": null,
   "epistemic": "theory",
   "confidence": "high",
-  "sources": [],
+  "sources": [
+   "src.c7-r1-01",
+   "src.c7-r1-02",
+   "src.c7-r1-03",
+   "src.c7-r1-04"
+  ],
   "verification": {
-   "status": "unverified",
-   "date": null,
-   "by": null
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
   },
   "target_level": 3,
   "curriculum": [
    "P00-S01",
-   "P01-S08"
+   "P01-S08",
+   "P01-S07"
   ],
   "history": [
    {
     "map_version": "1.0",
     "change": "作成",
     "reason": "引き継ぎ資料からの初期投入"
+   },
+   {
+    "map_version": "1.7",
+    "change": "出典を登録し、内容を具体化",
+    "reason": "出典なしだった（L0007）"
    }
   ]
  },
@@ -611,7 +642,7 @@
    "ja": "GPUと計算資源",
    "en": "GPUs & compute"
   },
-  "summary": "並列計算に強いGPUと大規模な計算資源が、深層学習の大規模化を可能にした。",
+  "summary": "並列計算に強いGPU（もとはゲームとグラフィックス用）が深層学習に転用され、学習の大規模化を可能にした。注目すべきAIモデルの学習計算量は2010年以降年4〜5倍で伸び、チップの効率の伸び（年数十%）との差は台数と支出で埋められてきた。世界のAI計算能力の71%を大手クラウド5社が所有する（Epoch AI 2026）。",
   "domains": [
    "D04",
    "D01"
@@ -621,21 +652,32 @@
   "time": null,
   "epistemic": "fact",
   "confidence": "high",
-  "sources": [],
+  "sources": [
+   "src.c7-r2-07",
+   "src.c7-r2-13",
+   "src.c7-c-02",
+   "src.c7-c-10"
+  ],
   "verification": {
-   "status": "unverified",
-   "date": null,
-   "by": null
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
   },
   "target_level": 3,
   "curriculum": [
-   "P02-S02"
+   "P02-S02",
+   "P01-S07"
   ],
   "history": [
    {
     "map_version": "1.0",
     "change": "作成",
     "reason": "引き継ぎ資料からの初期投入"
+   },
+   {
+    "map_version": "1.7",
+    "change": "出典を登録し、伸びと集中を追加",
+    "reason": "出典なし。計算量の伸びと集中、GPU の転用の偶然性が抜けていた（R2・C-02・C-10、L0007）"
    }
   ]
  },
@@ -824,7 +866,7 @@
    "ja": "大規模言語モデル（LLM）",
    "en": "Large language models"
   },
-  "summary": "大量のテキストで学習し、文章の続きを予測することを基本にして、多様な言語課題をこなすモデル。",
+  "summary": "大量の文章で「次の語」を予測するよう事前学習し、その後、人の評価による調整（RLHF など）や強化学習などの事後学習で、指示に従う・安全に答える・長く考えるといった振る舞いを身につけたモデル。いまの多くは画像や音声も扱う。学習の目標が単純であることと、内部に何が形成されるかは別の問題で、後者は論争中。",
   "domains": [
    "D02",
    "D04"
@@ -835,22 +877,31 @@
   "epistemic": "fact",
   "confidence": "high",
   "sources": [
+   "src.c7-r2-01",
+   "src.c7-r2-04",
+   "src.c7-r2-08",
    "src.vaswani2017"
   ],
   "verification": {
-   "status": "pending",
-   "date": null,
-   "by": null
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
   },
   "target_level": 4,
   "curriculum": [
-   "P02-S04"
+   "P02-S04",
+   "P01-S07"
   ],
   "history": [
    {
     "map_version": "1.0",
     "change": "作成",
     "reason": "引き継ぎ資料からの初期投入"
+   },
+   {
+    "map_version": "1.7",
+    "change": "訂正（中）：事前学習と事後学習を区別",
+    "reason": "要約が事前学習だけの説明で、事後学習（指示への追従の調整・RLHF・推論のための強化学習）が抜けていた（R2の指摘、L0007）"
    }
   ]
  },
@@ -1243,7 +1294,7 @@
    "ja": "記号AIと統計的機械学習",
    "en": "Symbolic AI & statistical learning"
   },
-  "summary": "1960〜2000年代、記号AI・探索・知識表現と、統計・機械学習が並行して発展した。",
+  "summary": "知識を記号と規則で書く記号AIと、データから重みを学ぶニューラルネット・統計的手法は、1950年代から並んで研究された。ただし対等ではなく、注目と資金は時期によって大きく偏った（『パーセプトロン』1969の論争、二度の「冬」）。言語処理では1990年前後から統計的な方法（IBM の統計的翻訳1990）が主流になっていった。",
   "domains": [
    "D02",
    "D04"
@@ -1251,27 +1302,38 @@
   "level": 3,
   "parent": "thm.ai-history",
   "time": {
-   "start_ya": 66,
-   "end_ya": 21,
-   "label": "1960〜2000年代"
+   "start_ya": 70,
+   "end_ya": 16,
+   "label": "1950年代〜2000年代"
   },
-  "epistemic": "fact",
+  "epistemic": "debate",
   "confidence": "medium",
-  "sources": [],
+  "sources": [
+   "src.c7-r1-17",
+   "src.c7-r1-18",
+   "src.c7-r1-31",
+   "src.nilsson2009"
+  ],
   "verification": {
-   "status": "unverified",
-   "date": null,
-   "by": null
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
   },
   "target_level": 2,
   "curriculum": [
-   "P02-S04"
+   "P02-S04",
+   "P01-S07"
   ],
   "history": [
    {
     "map_version": "1.0",
     "change": "作成",
     "reason": "引き継ぎ資料からの初期投入"
+   },
+   {
+    "map_version": "1.7",
+    "change": "訂正（中）：並行の実態と起点を補足",
+    "reason": "「並行して発展」は資金と注目の偏り・論争を落とし、統計側の起点は1960年代より前（R1の指摘、L0007）"
    }
   ]
  },
@@ -1584,7 +1646,7 @@
    "ja": "推論・マルチモーダル・エージェントの展開",
    "en": "Reasoning, multimodal & agents"
   },
-  "summary": "2024〜2026年、推論能力の向上、マルチモーダル化、ツール利用・エージェントが展開した。能力・信頼性・社会実装には分野差が大きく、用途は並存している。",
+  "summary": "2024〜2026年、答える前に長く「考える」よう調整した推論モデル（o1 2024年9月、DeepSeek-R1 2025年1月）、画像や音声も扱うマルチモーダル化、道具を使って長い作業をこなすエージェント化が進んだ。2026年12月時点で、主要各社の新モデルはいずれもコーディング・コンピューター操作・長時間の自律作業を特徴とする。コンピューター操作の第三者評価では2025年に66.3%で、人の基準（72.35%）には届いていない。",
   "domains": [
    "D04"
   ],
@@ -1592,18 +1654,23 @@
   "parent": "thm.ai-history",
   "time": {
    "start_ya": 2,
-   "end_ya": 0,
-   "label": "2024〜2026年"
+   "end_ya": null,
+   "label": "2024年〜"
   },
   "epistemic": "fact",
   "confidence": "medium",
   "sources": [
-   "src.hai-ai-index"
+   "src.c7-r2-24",
+   "src.c7-r2-25",
+   "src.c7-r2-27",
+   "src.c7-r2-27-b",
+   "src.c7-r2-27-c",
+   "src.c7-r2-28-b"
   ],
   "verification": {
-   "status": "pending",
-   "date": null,
-   "by": null
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
   },
   "target_level": 3,
   "curriculum": [
@@ -1614,6 +1681,11 @@
     "map_version": "1.0",
     "change": "作成",
     "reason": "引き継ぎ資料からの初期投入"
+   },
+   {
+    "map_version": "1.7",
+    "change": "深化：起点と2026年12月時点の状況",
+    "reason": "推論モデルの起点と、時点つきの最新状況を追加（R2、L0007）"
    }
   ]
  },
@@ -1865,7 +1937,7 @@
    "ja": "ChatGPTの一般公開",
    "en": "ChatGPT public release"
   },
-  "summary": "2022年11月、対話型の生成AIが一般に公開され、急速に普及した。",
+  "summary": "2022年11月30日、OpenAI は GPT-3.5 系のモデルを RLHF で対話向けに調整した ChatGPT を、無料の対話画面で公開した。新しい種類の技術の発明ではなく、公式発表自身がもっともらしい誤りなどの限界を挙げていた。2026年2月の同社の発表では週間利用者は9億人超（定義は非公開の自己申告）。",
   "domains": [
    "D04",
    "D05"
@@ -1874,18 +1946,19 @@
   "parent": "thm.ai-history",
   "time": {
    "start_ya": 4,
-   "end_ya": null,
-   "label": "2022年11月"
+   "end_ya": 4,
+   "label": "2022年11月30日"
   },
   "epistemic": "fact",
   "confidence": "high",
   "sources": [
-   "src.openai-chatgpt"
+   "src.openai-chatgpt",
+   "src.c7-r2-11"
   ],
   "verification": {
-   "status": "pending",
-   "date": null,
-   "by": null
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
   },
   "target_level": 3,
   "curriculum": [
@@ -1896,6 +1969,11 @@
     "map_version": "1.0",
     "change": "作成",
     "reason": "引き継ぎ資料からの初期投入"
+   },
+   {
+    "map_version": "1.7",
+    "change": "訂正（中）：日付・中身・数値に出典",
+    "reason": "日付・数値・出典がなく、新しい発明ではなかった点が抜けていた（R2の指摘、L0007）"
    }
   ]
  },
@@ -1959,7 +2037,7 @@
    "ja": "計算理論・電子計算機・情報理論",
    "en": "Theory of computation & electronic computers"
   },
-  "summary": "20世紀前半、計算理論、電子計算機、情報理論、神経科学が発展した。",
+  "summary": "20世紀前半〜半ば、計算理論（チューリング1936）、人工ニューロンの論理モデル（マカロックとピッツ1943）、情報理論（シャノン1948：情報を確率で測り、単語の連なりの確率で英語を近似した）、サイバネティクス（ウィーナー1948）が現れ、数学・論理学・神経科学・工学が合流した。",
   "domains": [
    "D02",
    "D04"
@@ -1969,25 +2047,36 @@
   "time": {
    "start_ya": 90,
    "end_ya": 76,
-   "label": "20世紀前半"
+   "label": "1936〜1950年"
   },
   "epistemic": "fact",
   "confidence": "high",
-  "sources": [],
+  "sources": [
+   "src.c7-r1-07",
+   "src.c7-r1-11",
+   "src.shannon1948",
+   "src.c7-r1-12"
+  ],
   "verification": {
-   "status": "unverified",
-   "date": null,
-   "by": null
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
   },
   "target_level": 3,
   "curriculum": [
-   "P02-S01"
+   "P02-S01",
+   "P01-S07"
   ],
   "history": [
    {
     "map_version": "1.0",
     "change": "作成",
     "reason": "引き継ぎ資料からの初期投入"
+   },
+   {
+    "map_version": "1.7",
+    "change": "出典を登録し、合流の中身を明記",
+    "reason": "要約から合流の中身が見えず、出典もなかった（R1の指摘、L0007）"
    }
   ]
  },
@@ -1995,10 +2084,10 @@
   "id": "evt.dartmouth",
   "type": "event",
   "title": {
-   "ja": "ダートマス会議",
-   "en": "Dartmouth workshop"
+   "ja": "ダートマスの提案書と研究会",
+   "en": "Dartmouth proposal (1955) and workshop (1956)"
   },
-  "summary": "1956年、「Artificial Intelligence」の研究分野が形成された。",
+  "summary": "「人工知能」の語は1955年8月31日付の研究会の提案書（マッカーシー、ミンスキー、ロチェスター、シャノン）で生まれた。提案書は知能の特徴は機械で模倣できるほど精密に記述できるという「推測」を掲げ、研究テーマに「ニューロン網」も含めた。1956年6〜8月の研究会は出入り自由で、全期間いたのは3人だけだった。AI研究の象徴的な出発点とされるが、考えの源流はサイバネティクスやシステム工学など、より広い。",
   "domains": [
    "D04",
    "D02"
@@ -2006,19 +2095,23 @@
   "level": 3,
   "parent": "thm.ai-history",
   "time": {
-   "start_ya": 70,
-   "end_ya": null,
-   "label": "1956年"
+   "start_ya": 71,
+   "end_ya": 70,
+   "label": "1955〜56年"
   },
   "epistemic": "fact",
   "confidence": "high",
   "sources": [
-   "src.dartmouth-ai"
+   "src.c7-r1-13",
+   "src.c7-r1-14",
+   "src.c7-r1-14-b",
+   "src.c7-r1-15",
+   "src.c7-c-05"
   ],
   "verification": {
-   "status": "pending",
-   "date": null,
-   "by": null
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
   },
   "target_level": 2,
   "curriculum": [
@@ -2029,6 +2122,20 @@
     "map_version": "1.0",
     "change": "作成",
     "reason": "引き継ぎ資料からの初期投入"
+   },
+   {
+    "map_version": "1.7",
+    "change": "訂正（中）：単純化を修正",
+    "reason": "「1956年、研究分野が形成された」は単純化しすぎ。語は1955年の提案書で、1956年の会は出入り自由の研究会。提案書は「ニューロン網」も含む（R1-13〜16、Dick 2019）"
+   }
+  ],
+  "perspectives": [
+   {
+    "label": "科学史",
+    "view": "標準的な通史はダートマスの意義を誇張しがちで、提唱者は戦後のシステム工学とサイバネティクスの伝統に根ざしていた（ディック）",
+    "sources": [
+     "src.c7-c-05"
+    ]
    }
   ]
  },
@@ -2039,7 +2146,7 @@
    "ja": "深層学習の進展",
    "en": "Rise of deep learning"
   },
-  "summary": "2010年代、GPU・データ・計算資源の進歩により深層学習が大きく進展した。",
+  "summary": "2010年代、深層学習が画像・音声・言語で大きく進展した。2012年の AlexNet（GPU 2枚で学習し、画像認識で2位に大差）が転機とされる。数十年前からのアルゴリズム（誤差逆伝播法、畳み込みネット）、人手でラベル付けした大規模データ（ImageNet）、ゲーム用に作られたGPUの転用が重なった。2018年度のチューリング賞（ベンジオ、ヒントン、ルカン）と2024年のノーベル物理学賞（ホップフィールド、ヒントン）で制度的にも評価された。",
   "domains": [
    "D02",
    "D04"
@@ -2047,29 +2154,39 @@
   "level": 3,
   "parent": "thm.ai-history",
   "time": {
-   "start_ya": 14,
+   "start_ya": 20,
    "end_ya": 7,
    "label": "2010年代"
   },
   "epistemic": "fact",
   "confidence": "high",
   "sources": [
-   "src.hai-ai-index"
+   "src.c7-r1-34b",
+   "src.c7-r1-34a",
+   "src.c7-r1-35",
+   "src.c7-r1-36",
+   "src.c7-c-02"
   ],
   "verification": {
-   "status": "pending",
-   "date": null,
-   "by": null
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
   },
   "target_level": 3,
   "curriculum": [
-   "P02-S04"
+   "P02-S04",
+   "P01-S07"
   ],
   "history": [
    {
     "map_version": "1.0",
     "change": "作成",
     "reason": "引き継ぎ資料からの初期投入"
+   },
+   {
+    "map_version": "1.7",
+    "change": "訂正（中）：原因の単一化を修正",
+    "reason": "原因をGPU・データ・計算資源に限っていた。アルゴリズムの蓄積、人手のラベル付け、ハードウェアの宝くじを追加（R1・C-02、L0007）"
    }
   ]
  },
@@ -2903,7 +3020,7 @@
    "ja": "機械式計算と数理論理・統計の発展",
    "en": "Mechanical calculation & mathematical logic"
   },
-  "summary": "17〜19世紀、機械式計算機、数理論理、統計、確率の研究が進んだ。",
+  "summary": "17〜19世紀、機械式計算機、数理論理、統計、確率の研究が進んだ。1842〜43年、ラブレスはバベッジの解析機関についての論文を英訳し、注記A〜G（約41ページ）を加えた。注記Gにはベルヌーイ数を計算する手順と、解析機関は何かを独創するものではないという趣旨の文がある。解析機関は完成しなかった。「世界初のプログラマー」という評価は論争的。",
   "domains": [
    "D02",
    "D04"
@@ -2917,21 +3034,29 @@
   },
   "epistemic": "fact",
   "confidence": "medium",
-  "sources": [],
+  "sources": [
+   "src.c7-r1-05"
+  ],
   "verification": {
-   "status": "unverified",
-   "date": null,
-   "by": null
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
   },
   "target_level": 2,
   "curriculum": [
-   "P02-S01"
+   "P02-S01",
+   "P01-S07"
   ],
   "history": [
    {
     "map_version": "1.0",
     "change": "作成",
     "reason": "引き継ぎ資料からの初期投入"
+   },
+   {
+    "map_version": "1.7",
+    "change": "出典を登録し、ラブレスの注記を追加",
+    "reason": "出典なしだった（L0007）"
    }
   ]
  },
@@ -3241,7 +3366,7 @@
    "ja": "Transformer論文",
    "en": "Transformer (Attention Is All You Need)"
   },
-  "summary": "2017年、注意機構に基づくTransformerが提案され、大規模言語モデルの基盤になった。",
+  "summary": "2017年6月、ヴァスワニら8人が、注意機構だけで文章を変換するモデル Transformer を提案した。並列化しやすく、翻訳で当時の最高成績を短い学習時間で達成した。その後、大規模言語モデルの基盤として広く使われるようになった。",
   "domains": [
    "D02",
    "D04"
@@ -3250,7 +3375,7 @@
   "parent": "thm.ai-history",
   "time": {
    "start_ya": 9,
-   "end_ya": null,
+   "end_ya": 9,
    "label": "2017年"
   },
   "epistemic": "fact",
@@ -3259,19 +3384,25 @@
    "src.vaswani2017"
   ],
   "verification": {
-   "status": "pending",
-   "date": null,
-   "by": null
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
   },
   "target_level": 4,
   "curriculum": [
-   "P02-S04"
+   "P02-S04",
+   "P01-S07"
   ],
   "history": [
    {
     "map_version": "1.0",
     "change": "作成",
     "reason": "引き継ぎ資料からの初期投入"
+   },
+   {
+    "map_version": "1.7",
+    "change": "訂正（低）：時点を分ける",
+    "reason": "2017年の出来事と、その後の評価が一文に混ざっていた（R1-34d）"
    }
   ]
  },
@@ -3940,7 +4071,7 @@
    "ja": "AI革命は過去の技術革新と何が似て、何が異なるか",
    "en": "How does AI compare with past technological revolutions?"
   },
-  "summary": "技術・産業史から生成AIへの接続の問い。",
+  "summary": "AI革命は過去の技術革新と何が似て、何が異なるか。電化では生産性に効くまで数十年かかったという研究があり、情報技術でも「生産性の逆説」が論じられた。生成AIを汎用技術とみる研究もある。普及の速さと、言葉という能力を扱う点が違う可能性がある。",
   "domains": [
    "D04",
    "D07"
@@ -3950,21 +4081,32 @@
   "time": null,
   "epistemic": "debate",
   "confidence": "high",
-  "sources": [],
+  "sources": [
+   "src.david1990",
+   "src.c7-r3-17",
+   "src.c7-r3-13",
+   "src.c7-c-12-c"
+  ],
   "verification": {
-   "status": "unverified",
-   "date": null,
-   "by": null
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
   },
   "target_level": 3,
   "curriculum": [
-   "P03-S01"
+   "P03-S01",
+   "P01-S07"
   ],
   "history": [
    {
     "map_version": "1.0",
     "change": "作成",
     "reason": "引き継ぎ資料からの初期投入"
+   },
+   {
+    "map_version": "1.7",
+    "change": "出典を登録",
+    "reason": "汎用技術・生産性の逆説の資料を追加（L0007）"
    }
   ]
  },
@@ -4044,7 +4186,7 @@
    "ja": "人間の知能とAIの知能の共通点と相違点は何か",
    "en": "How do human and machine intelligence compare?"
   },
-  "summary": "生命・脳科学から生成AIへの接続の問い。",
+  "summary": "人間の知能とAIの知能の共通点と相違点は何か。エネルギー（脳は約20W）、学習する言葉の量（子どもは20歳までに約2×10⁸語、LLM は10¹¹〜10¹³トークン）、仕組みのいずれでも桁違いに異なる。人間が少ないデータで言語を学べる理由は未解決。",
   "domains": [
    "D03",
    "D08"
@@ -4054,11 +4196,15 @@
   "time": null,
   "epistemic": "debate",
   "confidence": "high",
-  "sources": [],
+  "sources": [
+   "src.c7-r3-02",
+   "src.c7-r3-03",
+   "src.c7-r3-04"
+  ],
   "verification": {
-   "status": "unverified",
-   "date": null,
-   "by": null
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
   },
   "target_level": 3,
   "curriculum": [
@@ -4069,6 +4215,11 @@
     "map_version": "1.0",
     "change": "作成",
     "reason": "引き継ぎ資料からの初期投入"
+   },
+   {
+    "map_version": "1.7",
+    "change": "出典を登録し、比較の材料を追加",
+    "reason": "出典なしだった（L0007）"
    }
   ]
  },
@@ -4337,7 +4488,7 @@
    "ja": "なぜ生成AIは2020年代に急速に発展・普及したのか",
    "en": "Why did generative AI take off in the 2020s?"
   },
-  "summary": "第一の本格探究テーマ。技術的・経済的・社会的な条件と、今後の制約を問う。",
+  "summary": "なぜ生成AIは2020年代に急速に発展・普及したのか。L0007の整理では、技術（Transformer、事前学習と調整）、計算と資本（学習計算量の年4〜5倍の伸び、投資の集中）、データ（ウェブ規模の文章）、人の労働（評価とラベル付け）、制度（研究資金・著作権・規制）、偶然（ゲーム用GPUの転用）が積み重なった。どれが必要条件かは反実仮想で確かめにくい。",
   "domains": [
    "D04",
    "D05",
@@ -4348,11 +4499,18 @@
   "time": null,
   "epistemic": "debate",
   "confidence": "high",
-  "sources": [],
+  "sources": [
+   "src.c7-r2-05",
+   "src.c7-r2-08",
+   "src.c7-r2-13",
+   "src.c7-c-02",
+   "src.c7-c-10",
+   "src.c7-c-01"
+  ],
   "verification": {
-   "status": "unverified",
-   "date": null,
-   "by": null
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
   },
   "target_level": 3,
   "curriculum": [
@@ -4364,6 +4522,11 @@
     "map_version": "1.0",
     "change": "作成",
     "reason": "引き継ぎ資料からの初期投入"
+   },
+   {
+    "map_version": "1.7",
+    "change": "出典を登録し、成立条件の整理を追加",
+    "reason": "L0007の中心の問い。成立条件マップの要約を追加"
    }
   ]
  },
@@ -4374,7 +4537,7 @@
    "ja": "AIと経済",
    "en": "AI & the economy"
   },
-  "summary": "AIによって生産性・雇用・賃金・企業利益がどう変わるか。因果の推定が難しい領域。",
+  "summary": "AIによって生産性・雇用・賃金・企業利益がどう変わるか。顧客対応で解決件数が15%上がった研究、労働市場全体では賃金・労働時間への効果がほぼゼロだった研究、10年で全要素生産性の上昇は最大0.66%とする推計など、測る単位と時期で結果が大きく割れる。因果の推定が難しい領域。",
   "domains": [
    "D05"
   ],
@@ -4387,21 +4550,32 @@
   },
   "epistemic": "debate",
   "confidence": "medium",
-  "sources": [],
+  "sources": [
+   "src.c7-r3-14",
+   "src.c7-r3-16",
+   "src.c7-r3-15",
+   "src.c7-c-18"
+  ],
   "verification": {
-   "status": "unverified",
-   "date": null,
-   "by": null
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
   },
   "target_level": 3,
   "curriculum": [
-   "P02-S05"
+   "P02-S05",
+   "P01-S07"
   ],
   "history": [
    {
     "map_version": "1.0",
     "change": "作成",
     "reason": "引き継ぎ資料からの初期投入"
+   },
+   {
+    "map_version": "1.7",
+    "change": "出典を登録し、推計の割れ方を追加",
+    "reason": "出典なしだった（L0007）"
    }
   ]
  },
@@ -4412,7 +4586,7 @@
    "ja": "AIの開発・支配・規制",
    "en": "AI development, power & regulation"
   },
-  "summary": "AIを誰が開発・支配・規制するのか。国家競争・安全保障・制度設計を扱う。",
+  "summary": "AIを誰が開発・支配・規制するのか。地域ごとの規制の型（EU のリスク規制、日本の推進法、米国の産業主導と連邦・州の争い、中国の内容管理）、国際的な枠組み（広島AIプロセス、国連の科学パネルと対話）、輸出規制、著作権、データ作業の労働を扱う。",
   "domains": [
    "D06"
   ],
@@ -4425,21 +4599,33 @@
   },
   "epistemic": "debate",
   "confidence": "medium",
-  "sources": [],
+  "sources": [
+   "src.c7-r3-18",
+   "src.c7-r3-21",
+   "src.c7-r3-23",
+   "src.c7-r3-25",
+   "src.c7-r3-27"
+  ],
   "verification": {
-   "status": "unverified",
-   "date": null,
-   "by": null
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
   },
   "target_level": 2,
   "curriculum": [
-   "P03-S02"
+   "P03-S02",
+   "P01-S07"
   ],
   "history": [
    {
     "map_version": "1.0",
     "change": "作成",
     "reason": "引き継ぎ資料からの初期投入"
+   },
+   {
+    "map_version": "1.7",
+    "change": "範囲を拡張し出典を登録",
+    "reason": "要約が国家競争・安全保障に限られ、著作権・労働・連邦と州の争いが入っていなかった（R3の指摘、L0007）"
    }
   ]
  },
@@ -4450,7 +4636,7 @@
    "ja": "計算機とAIの歴史",
    "en": "History of computing & AI"
   },
-  "summary": "機械式計算から電子計算機、AI研究の誕生、深層学習、Transformer、生成AIまでの流れ。",
+  "summary": "計算とは何か（ラブレス1843、チューリング1936）、情報とは何か（シャノン1948）という問いから、人工ニューロン（1943）、記号AIとニューラルネットの二つの道、期待と失望の周期（「AIの冬」）、統計への転換（1990年代）、深層学習の再起（2012）、Transformer（2017）、生成AIの製品化（2022）までの流れ。一本道ではなく、合流と分岐をくり返した。",
   "domains": [
    "D04",
    "D02"
@@ -4458,20 +4644,24 @@
   "level": 2,
   "parent": null,
   "time": {
-   "start_ya": 386,
+   "start_ya": 183,
    "end_ya": 0,
-   "label": "17世紀〜現在"
+   "label": "1843年〜現在"
   },
   "epistemic": "fact",
   "confidence": "high",
   "sources": [
-   "src.dartmouth-ai",
-   "src.vaswani2017"
+   "src.c7-r1-05",
+   "src.c7-r1-07",
+   "src.shannon1948",
+   "src.nilsson2009",
+   "src.vaswani2017",
+   "src.dartmouth-ai"
   ],
   "verification": {
-   "status": "pending",
-   "date": null,
-   "by": null
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
   },
   "target_level": 4,
   "curriculum": [
@@ -4483,6 +4673,11 @@
     "map_version": "1.0",
     "change": "作成",
     "reason": "引き継ぎ資料からの初期投入"
+   },
+   {
+    "map_version": "1.7",
+    "change": "要約と出典を更新",
+    "reason": "1843年の注記から2026年までの六つの流れ（計算と情報・記号AI・ニューラルネット・言語と統計・生成AI・制度）として整理（L0007）"
    }
   ]
  },
@@ -5090,7 +5285,7 @@
    "ja": "脳・認知・知能",
    "en": "Brain, cognition & intelligence"
   },
-  "summary": "人間の知能はどう成り立つか。AIの知能との共通点・相違点を考える基盤。",
+  "summary": "人間の知能はどう成り立つか。成人男性の脳は約861億のニューロンをもち（アゼヴェドら2009）、約20Wで動く。AIの知能との共通点・相違点を考える基盤。",
   "domains": [
    "D03",
    "D08"
@@ -5100,11 +5295,14 @@
   "time": null,
   "epistemic": "debate",
   "confidence": "medium",
-  "sources": [],
+  "sources": [
+   "src.c7-r3-01",
+   "src.c7-r3-02"
+  ],
   "verification": {
-   "status": "unverified",
-   "date": null,
-   "by": null
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
   },
   "target_level": 3,
   "curriculum": [
@@ -5115,6 +5313,11 @@
     "map_version": "1.0",
     "change": "作成",
     "reason": "引き継ぎ資料からの初期投入"
+   },
+   {
+    "map_version": "1.7",
+    "change": "出典を登録し、脳の数値を追加",
+    "reason": "出典なしだった（L0007）"
    }
   ]
  },
@@ -5988,7 +6191,9 @@
    "src.notion-ai-glossary"
   ],
   "verification": {
-   "status": "unverified"
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（あなたのメモの確認）"
   },
   "target_level": 1,
   "curriculum": [],
@@ -6024,7 +6229,9 @@
    "src.notion-ai-glossary"
   ],
   "verification": {
-   "status": "unverified"
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（あなたのメモの確認）"
   },
   "target_level": 1,
   "curriculum": [],
@@ -6423,7 +6630,9 @@
    "src.notion-ai-glossary"
   ],
   "verification": {
-   "status": "unverified"
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（あなたのメモの確認）"
   },
   "target_level": 1,
   "curriculum": [],
@@ -7039,7 +7248,9 @@
    "src.notion-ai-glossary"
   ],
   "verification": {
-   "status": "unverified"
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（あなたのメモの確認）"
   },
   "target_level": 1,
   "curriculum": [],
@@ -7544,7 +7755,9 @@
    "src.notion-ai-glossary"
   ],
   "verification": {
-   "status": "unverified"
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（あなたのメモの確認）"
   },
   "target_level": 1,
   "curriculum": [],
@@ -7941,7 +8154,9 @@
    "src.notion-ai-glossary"
   ],
   "verification": {
-   "status": "unverified"
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（あなたのメモの確認）"
   },
   "target_level": 1,
   "curriculum": [],
@@ -7977,7 +8192,9 @@
    "src.notion-ai-glossary"
   ],
   "verification": {
-   "status": "unverified"
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（あなたのメモの確認）"
   },
   "target_level": 1,
   "curriculum": [],
@@ -8265,7 +8482,9 @@
    "src.notion-ai-glossary"
   ],
   "verification": {
-   "status": "unverified"
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（あなたのメモの確認）"
   },
   "target_level": 1,
   "curriculum": [],
@@ -8373,7 +8592,9 @@
    "src.notion-ai-glossary"
   ],
   "verification": {
-   "status": "unverified"
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（あなたのメモの確認）"
   },
   "target_level": 1,
   "curriculum": [],
@@ -8517,7 +8738,9 @@
    "src.notion-ai-glossary"
   ],
   "verification": {
-   "status": "unverified"
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（あなたのメモの確認）"
   },
   "target_level": 1,
   "curriculum": [],
@@ -10496,7 +10719,9 @@
    "src.notion-general-glossary"
   ],
   "verification": {
-   "status": "unverified"
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（あなたのメモの確認）"
   },
   "target_level": 1,
   "curriculum": [],
@@ -18168,6 +18393,891 @@
     "map_version": "1.6",
     "change": "作成",
     "reason": "サイクル0006（L0006 20世紀と現代）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "evt.turing-1950",
+  "type": "event",
+  "title": {
+   "ja": "チューリング「計算する機械と知能」と模倣ゲーム",
+   "en": "Turing (1950) and the imitation game"
+  },
+  "summary": "チューリングは1950年、「機械は考えるか」を、文字のやりとりだけで人間と機械を見分けさせる「模倣ゲーム」に置き換え、約50年後には平均的な質問者が5分で正しく見抜ける確率が70%以下になると予想した。ラブレスの「機械は独創しない」という見方にも応じた。合格を思考の十分条件とはしない見方が多い。2025年の実験では人物設定を与えた GPT-4.5 が73%の確率で人間と判定された（査読前）。",
+  "domains": [
+   "D02",
+   "D08"
+  ],
+  "level": 3,
+  "parent": "thm.ai-history",
+  "time": {
+   "start_ya": 76,
+   "end_ya": 76,
+   "label": "1950年"
+  },
+  "epistemic": "debate",
+  "confidence": "high",
+  "sources": [
+   "src.c7-r1-06",
+   "src.c7-r3-05",
+   "src.c7-r3-06"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S07"
+  ],
+  "history": [
+   {
+    "map_version": "1.7",
+    "change": "作成",
+    "reason": "サイクル0007（L0007 学問体系と生成AIの位置）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "evt.artificial-neurons",
+  "type": "event",
+  "title": {
+   "ja": "人工ニューロンとパーセプトロン（1943〜1969）",
+   "en": "Artificial neurons and the perceptron"
+  },
+  "summary": "マカロックとピッツ（1943）は神経細胞を単純な論理素子とみなす論理計算を示し、ローゼンブラット（1958）は学習機械パーセプトロンを脳のモデルとして発表した。ミンスキーとパパートの『パーセプトロン』（1969）が研究を止めたという通説には、資金と支持者の配分を重視する異論がある（オラサラン1991）。ソ連のイヴァフネンコ（1965）、日本の甘利（1967）にも多層の学習の研究がある。",
+  "domains": [
+   "D02",
+   "D03"
+  ],
+  "level": 3,
+  "parent": "thm.ai-history",
+  "time": {
+   "start_ya": 83,
+   "end_ya": 57,
+   "label": "1943〜1969年"
+  },
+  "epistemic": "debate",
+  "confidence": "medium",
+  "sources": [
+   "src.c7-r1-11",
+   "src.c7-r1-17",
+   "src.c7-r1-18",
+   "src.c7-c-04",
+   "src.c7-r1-19"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S07"
+  ],
+  "history": [
+   {
+    "map_version": "1.7",
+    "change": "作成",
+    "reason": "サイクル0007（L0007 学問体系と生成AIの位置）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "evt.ai-winters",
+  "type": "event",
+  "title": {
+   "ja": "AIの冬：期待と失望の周期",
+   "en": "AI winters"
+  },
+  "summary": "AIへの期待がしぼみ、資金や活動が減った時期の通称。英国のライトヒル報告（1973）は組合せ爆発を一般的な障害とし、とくにロボット研究の進展を厳しく評価した。1980年代末には AI 企業の閉鎖が相次ぎ、DARPA の基礎AI計画の予算は1987〜89年に4,700万ドルから3,100万ドルに減った。時期・深さ・原因の評価は国と分野で異なり論争的で、研究は「機械学習」の名などで続いた。",
+  "domains": [
+   "D04",
+   "D02"
+  ],
+  "level": 3,
+  "parent": "thm.ai-history",
+  "time": {
+   "start_ya": 53,
+   "end_ya": 33,
+   "label": "1970年代・1980年代末〜1990年代前半",
+   "uncertainty": "区切りは論争的"
+  },
+  "epistemic": "debate",
+  "confidence": "medium",
+  "sources": [
+   "src.c7-r1-25",
+   "src.c7-r1-26",
+   "src.nilsson2009",
+   "src.c7-r1-30"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S07"
+  ],
+  "history": [
+   {
+    "map_version": "1.7",
+    "change": "作成",
+    "reason": "サイクル0007（L0007 学問体系と生成AIの位置）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "con.expert-systems",
+  "type": "concept",
+  "title": {
+   "ja": "エキスパートシステム",
+   "en": "Expert systems"
+  },
+  "summary": "専門家の知識を「もし〜なら〜」の規則として書き込んだシステム。1980年代に期待を集め、DEC 社の R1（XCON）は1980年に772の規則で受注構成を自動化し、1989年までに約17,500の規則に膨らんだ。規則が増えるほど保守が難しくなり、多くの企業が廃業・買収・方針転換に至った。",
+  "domains": [
+   "D04",
+   "D02"
+  ],
+  "level": 4,
+  "parent": "con.symbolic-and-statistical-ai",
+  "time": {
+   "start_ya": 46,
+   "end_ya": 36,
+   "label": "1980年代"
+  },
+  "epistemic": "fact",
+  "confidence": "high",
+  "sources": [
+   "src.c7-r1-27",
+   "src.nilsson2009"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S07"
+  ],
+  "history": [
+   {
+    "map_version": "1.7",
+    "change": "作成",
+    "reason": "サイクル0007（L0007 学問体系と生成AIの位置）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "evt.fifth-generation",
+  "type": "event",
+  "title": {
+   "ja": "第五世代コンピュータ・プロジェクト",
+   "en": "Fifth Generation Computer Systems project"
+  },
+  "summary": "通商産業省が1982年に始め、ICOT が推進した日本の国家プロジェクト（〜1992）。論理プログラミングで並列処理と知識情報処理を組み合わせることを目指し、最大512プロセッサの並列推論マシンを作った。予算は出典により約540億円〜4億ドル超と幅がある。評価は「商業的には失敗」から「構想は成功、ハードウェアが課題」まで割れ、米英欧の研究政策を動かした。",
+  "domains": [
+   "D04",
+   "D06"
+  ],
+  "level": 3,
+  "parent": "evt.ai-winters",
+  "time": {
+   "start_ya": 44,
+   "end_ya": 34,
+   "label": "1982〜1992年"
+  },
+  "epistemic": "debate",
+  "confidence": "medium",
+  "sources": [
+   "src.c7-r1-28",
+   "src.c7-r1-29",
+   "src.c7-r1-29-b",
+   "src.c7-r1-29-c",
+   "src.nilsson2009"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S07"
+  ],
+  "history": [
+   {
+    "map_version": "1.7",
+    "change": "作成",
+    "reason": "サイクル0007（L0007 学問体系と生成AIの位置）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "con.statistical-nlp",
+  "type": "concept",
+  "title": {
+   "ja": "統計的言語処理と分布仮説",
+   "en": "Statistical NLP and the distributional hypothesis"
+  },
+  "summary": "語の意味は使われる文脈の分布から分かるという分布仮説（ハリス1954、ファース1957）と、大量の文章から確率を推定する方法が合流した流れ。シャノン（1948）の単語の連なりによる英語の近似、IBM の統計的機械翻訳（1990）、word2vec（2013）へと続く。長尾真の用例ベース翻訳（1984）はデータ中心の別の源流。",
+  "domains": [
+   "D02",
+   "D09"
+  ],
+  "level": 3,
+  "parent": "con.symbolic-and-statistical-ai",
+  "time": {
+   "start_ya": 78,
+   "end_ya": 13,
+   "label": "1948〜2013年"
+  },
+  "epistemic": "theory",
+  "confidence": "medium",
+  "sources": [
+   "src.shannon1948",
+   "src.c7-r1-31",
+   "src.c7-r1-32",
+   "src.c7-r1-33",
+   "src.c7-c-06"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S07"
+  ],
+  "history": [
+   {
+    "map_version": "1.7",
+    "change": "作成",
+    "reason": "サイクル0007（L0007 学問体系と生成AIの位置）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "evt.backpropagation",
+  "type": "event",
+  "title": {
+   "ja": "誤差逆伝播法：先行研究と1986年の普及",
+   "en": "Backpropagation"
+  },
+  "summary": "出力と正解の誤差を逆向きにたどって多層のネットの重みを調整する方法。1986年のラメルハート、ヒントン、ウィリアムズの Nature 論文で広く知られた。数学的な核（自動微分の逆モード）は1970年のリンナインマーの修士論文、1974年のウェアボスの博士論文などにさかのぼり、甘利（1967）の確率的勾配法の研究もある。誰を発明者とするかは論争。",
+  "domains": [
+   "D02",
+   "D04"
+  ],
+  "level": 3,
+  "parent": "evt.deep-learning",
+  "time": {
+   "start_ya": 56,
+   "end_ya": 40,
+   "label": "1970〜1986年"
+  },
+  "epistemic": "debate",
+  "confidence": "medium",
+  "sources": [
+   "src.c7-r1-21",
+   "src.c7-r1-22",
+   "src.c7-r1-22-b",
+   "src.c7-r1-19"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S07"
+  ],
+  "history": [
+   {
+    "map_version": "1.7",
+    "change": "作成",
+    "reason": "サイクル0007（L0007 学問体系と生成AIの位置）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "evt.imagenet-alexnet",
+  "type": "event",
+  "title": {
+   "ja": "畳み込みネット、ImageNet、AlexNet",
+   "en": "CNNs, ImageNet and AlexNet"
+  },
+  "summary": "福島邦彦のネオコグニトロン（1980）、ルカンらの郵便番号認識（1989）に続き、デンらが人のクラウドソーシングで画像を確認した大規模データ ImageNet（2009）を作った。2012年、AlexNet は GTX 580 を2枚使って5〜6日で学習し、画像認識コンテストで上位5位の誤り率15.3%（2位26.2%）を記録した。",
+  "domains": [
+   "D02",
+   "D04"
+  ],
+  "level": 3,
+  "parent": "evt.deep-learning",
+  "time": {
+   "start_ya": 46,
+   "end_ya": 14,
+   "label": "1980〜2012年"
+  },
+  "epistemic": "fact",
+  "confidence": "high",
+  "sources": [
+   "src.c7-r1-20",
+   "src.c7-r1-23",
+   "src.c7-r1-34a",
+   "src.c7-r1-34b"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S07"
+  ],
+  "history": [
+   {
+    "map_version": "1.7",
+    "change": "作成",
+    "reason": "サイクル0007（L0007 学問体系と生成AIの位置）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "evt.alphago",
+  "type": "event",
+  "title": {
+   "ja": "AlphaGo",
+   "en": "AlphaGo"
+  },
+  "summary": "DeepMind の囲碁プログラム。手を選ぶネットと局面を評価するネットを、人間の棋譜からの学習と自己対戦の強化学習で訓練し、古典的な探索と組み合わせた（Nature 2016年1月）。2016年3月に李世乭九段に4勝1敗。学習と探索の組み合わせで、「記号対ニューラルネット」の二分法では捉えきれない例。",
+  "domains": [
+   "D02",
+   "D04"
+  ],
+  "level": 4,
+  "parent": "evt.deep-learning",
+  "time": {
+   "start_ya": 10,
+   "end_ya": 10,
+   "label": "2016年"
+  },
+  "epistemic": "fact",
+  "confidence": "high",
+  "sources": [
+   "src.c7-r1-34c",
+   "src.c7-r1-34c-b"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S07"
+  ],
+  "history": [
+   {
+    "map_version": "1.7",
+    "change": "作成",
+    "reason": "サイクル0007（L0007 学問体系と生成AIの位置）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "evt.pretrained-lm",
+  "type": "event",
+  "title": {
+   "ja": "事前学習モデルと GPT-3（2018〜2020）",
+   "en": "Pre-trained language models and GPT-3"
+  },
+  "summary": "2018年、OpenAI の GPT と Google の BERT が、大量の文章で事前学習し課題に合わせて微調整する方式を定着させた。2019年の GPT-2 は悪用の懸念から段階的に公開された。2020年の GPT-3（1750億パラメータ）は、指示と数個の例を文章で与えるだけで多くの課題をこなし、「一つのモデルに文章で頼む」使い方を示した。論文自身が試験問題の混入の懸念を認めていた。",
+  "domains": [
+   "D02",
+   "D04"
+  ],
+  "level": 3,
+  "parent": "thm.ai-history",
+  "time": {
+   "start_ya": 8,
+   "end_ya": 6,
+   "label": "2018〜2020年"
+  },
+  "epistemic": "fact",
+  "confidence": "high",
+  "sources": [
+   "src.c7-r2-01",
+   "src.c7-r2-02",
+   "src.c7-r2-03",
+   "src.c7-r2-04"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S07"
+  ],
+  "history": [
+   {
+    "map_version": "1.7",
+    "change": "作成",
+    "reason": "サイクル0007（L0007 学問体系と生成AIの位置）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "con.scaling-laws",
+  "type": "concept",
+  "title": {
+   "ja": "スケーリング則",
+   "en": "Scaling laws"
+  },
+  "summary": "モデルの大きさ・データ量・計算量を増やすと、言語モデルの誤差がべき乗則に従って規則的に下がるという経験則（カプランら2020）。最適な大きさとデータ量の比はホフマンら（2022、Chinchilla）で改訂された。なぜ成り立つかの理論はない。規模を大きくすると新しい能力が急に現れる「創発」には、評価指標の選び方による見かけだという有力な批判がある。",
+  "domains": [
+   "D02",
+   "D05"
+  ],
+  "level": 3,
+  "parent": "con.llm",
+  "time": {
+   "start_ya": 6,
+   "end_ya": 4,
+   "label": "2020年〜"
+  },
+  "epistemic": "theory",
+  "confidence": "medium",
+  "sources": [
+   "src.c7-r2-05",
+   "src.c7-r2-06",
+   "src.c7-c-03"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S07"
+  ],
+  "history": [
+   {
+    "map_version": "1.7",
+    "change": "作成",
+    "reason": "サイクル0007（L0007 学問体系と生成AIの位置）の確認済みの主張から"
+   }
+  ],
+  "perspectives": [
+   {
+    "label": "規模でどこまで行けるか",
+    "view": "計算を活用する汎用的な方法が長い目で勝つ（サットン2019）。一方、学会員調査では規模の拡大だけで汎用的な知能に至ることに懐疑的な回答が76%（AAAI 2025）",
+    "sources": [
+     "src.c7-c-01",
+     "src.c7-c-01-b"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "con.rlhf",
+  "type": "concept",
+  "title": {
+   "ja": "事後学習と RLHF（人間のフィードバックによる強化学習）",
+   "en": "Post-training and RLHF"
+  },
+  "summary": "人がモデルの回答に順位を付けたデータを報酬にしてモデルを調整する方法。InstructGPT（2022）では、調整した13億パラメータのモデルの回答が1750億パラメータの GPT-3 より人に好まれた。事前学習の能力と、使える製品にする事後学習が別の工程であることを示した。評価・ラベル付けの人の労働に依存し、ケニアの作業者の低賃金と精神的負担が報じられた（報道と委託先の主張は食い違う）。",
+  "domains": [
+   "D02",
+   "D05"
+  ],
+  "level": 3,
+  "parent": "con.llm",
+  "time": {
+   "start_ya": 4,
+   "end_ya": null,
+   "label": "2022年〜"
+  },
+  "epistemic": "fact",
+  "confidence": "high",
+  "sources": [
+   "src.c7-r2-08",
+   "src.c7-r3-33",
+   "src.c7-r3-35"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S07"
+  ],
+  "history": [
+   {
+    "map_version": "1.7",
+    "change": "作成",
+    "reason": "サイクル0007（L0007 学問体系と生成AIの位置）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "con.compute-concentration",
+  "type": "concept",
+  "title": {
+   "ja": "計算資源の伸びと集中",
+   "en": "Growth and concentration of compute"
+  },
+  "summary": "最前線の言語モデルの学習計算量は2020年以降年5倍、学習費用は年3.5倍で伸びた（Epoch AI 2026）。世界のAI計算能力の71%を大手クラウド5社が所有し、2025年の注目すべきモデルの91%超が企業製だった（AI Index 2026）。チップ・製造・装置・クラウドの各段階で少数の企業への集中が指摘され、規模の経済という反対の見方もある。",
+  "domains": [
+   "D05",
+   "D04"
+  ],
+  "level": 3,
+  "parent": "con.gpu-compute",
+  "time": {
+   "start_ya": 16,
+   "end_ya": null,
+   "label": "2010年代〜"
+  },
+  "epistemic": "fact",
+  "confidence": "medium",
+  "sources": [
+   "src.c7-r2-07",
+   "src.c7-r2-13",
+   "src.c7-c-07-b",
+   "src.c7-c-10"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S07"
+  ],
+  "history": [
+   {
+    "map_version": "1.7",
+    "change": "作成",
+    "reason": "サイクル0007（L0007 学問体系と生成AIの位置）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "con.ai-investment",
+  "type": "concept",
+  "title": {
+   "ja": "AIへの投資と産業の構造",
+   "en": "AI investment and industry structure"
+  },
+  "summary": "2025年の世界の企業によるAI投資は約5817億ドルで、米国約2859億ドル、欧州約209億ドル、中国約124億ドル（AI Index 2026。中国は国家資金を十分に反映しない可能性）。NVIDIA の2026年8〜10月期のデータセンター部門の売上は1076億ドル。学習1回分の費用は GPT-4 で約7900万ドルと推計される。投資の回収が見通しどおり進むかは論争。",
+  "domains": [
+   "D05",
+   "D04"
+  ],
+  "level": 3,
+  "parent": "q.why-genai-2020s",
+  "time": {
+   "start_ya": 6,
+   "end_ya": null,
+   "label": "2020年代"
+  },
+  "epistemic": "fact",
+  "confidence": "medium",
+  "sources": [
+   "src.c7-r2-18",
+   "src.c7-r2-15",
+   "src.c7-r2-20",
+   "src.c7-r2-21"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S07"
+  ],
+  "history": [
+   {
+    "map_version": "1.7",
+    "change": "作成",
+    "reason": "サイクル0007（L0007 学問体系と生成AIの位置）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "con.reasoning-models",
+  "type": "concept",
+  "title": {
+   "ja": "推論モデルと推論時の計算",
+   "en": "Reasoning models and test-time compute"
+  },
+  "summary": "答える前に長い思考の連鎖を生成するよう強化学習で調整したモデルの通称。o1（2024年9月）は学習時と使うときの両方の計算を増やすと性能が上がるとし、DeepSeek-R1（2025年1月公開、同年9月 Nature）は人の手本なしの強化学習で自己点検の振る舞いが現れたと報告した。R1 の約29.4万ドルという学習費用は限定的な数字。「推論」は人間の推論と同じとは限らない。",
+  "domains": [
+   "D02",
+   "D04"
+  ],
+  "level": 3,
+  "parent": "con.llm",
+  "time": {
+   "start_ya": 2,
+   "end_ya": null,
+   "label": "2024年〜"
+  },
+  "epistemic": "fact",
+  "confidence": "medium",
+  "sources": [
+   "src.c7-r2-24",
+   "src.c7-r2-25",
+   "src.c7-r2-26"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S07"
+  ],
+  "history": [
+   {
+    "map_version": "1.7",
+    "change": "作成",
+    "reason": "サイクル0007（L0007 学問体系と生成AIの位置）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "con.hallucination",
+  "type": "concept",
+  "title": {
+   "ja": "作話（ハルシネーション）と評価の難しさ",
+   "en": "Hallucination and the difficulty of evaluation"
+  },
+  "summary": "言語モデルがもっともらしい誤りを自信をもって述べること。OpenAI の分析（2025）は、低頻度の事実の予測の難しさと、正答率だけの採点が当てずっぽうを有利にすることを原因に挙げた。評価には飽和・試験問題の混入・無効な問題の問題がある（AI Index 2026）。「幻覚」は比喩で、「でたらめ（bullshit）」と呼ぶべきだという主張もある。",
+  "domains": [
+   "D02",
+   "D08"
+  ],
+  "level": 3,
+  "parent": "con.llm",
+  "time": null,
+  "epistemic": "theory",
+  "confidence": "medium",
+  "sources": [
+   "src.c7-r2-33",
+   "src.c7-r2-28-b",
+   "src.c7-c-14",
+   "src.c7-c-14-b"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S07"
+  ],
+  "history": [
+   {
+    "map_version": "1.7",
+    "change": "作成",
+    "reason": "サイクル0007（L0007 学問体系と生成AIの位置）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "con.understanding-debate",
+  "type": "concept",
+  "title": {
+   "ja": "LLMは「理解」しているか",
+   "en": "Do LLMs understand?"
+  },
+  "summary": "サールの中国語の部屋（1980）、ベンダーらの「確率的オウム」（2021）は記号操作・統計だけでは意味に足りないとする。オセロの研究は内部に盤面を表す世界モデルが生じることを示し、厳しい評価の研究はその世界モデルが一貫せず脆いことを示した。自然言語処理の研究者の意見はほぼ半々。意識については、現在のAIにはないが作る障壁はないとする報告（2023）があり、前提によって結論が変わる。",
+  "domains": [
+   "D08",
+   "D03",
+   "D02"
+  ],
+  "level": 3,
+  "parent": "q.human-vs-ai-intelligence",
+  "time": null,
+  "epistemic": "debate",
+  "confidence": "medium",
+  "sources": [
+   "src.c7-r3-07",
+   "src.c7-r3-08",
+   "src.c7-r3-09",
+   "src.c7-r3-10",
+   "src.c7-c-13",
+   "src.c7-r3-12"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S07"
+  ],
+  "history": [
+   {
+    "map_version": "1.7",
+    "change": "作成",
+    "reason": "サイクル0007（L0007 学問体系と生成AIの位置）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "con.ai-regulation",
+  "type": "concept",
+  "title": {
+   "ja": "AI規制の型（EU・日本・米国・中国）と国際的な枠組み",
+   "en": "Models of AI regulation"
+  },
+  "summary": "EU のAI法（2024年発効、段階適用。2026年の改正で高リスクの義務を2027〜28年に延期し、禁止事項を追加）、日本の AI推進法（2025年全面施行、罰則なし）と人工知能基本計画、米国の大統領令（2025年、州法への対抗）、中国の生成AI暫定弁法（2023年施行）。国際的には広島AIプロセス（2023）、国連のAI科学パネルとグローバル対話（2025年決議）。",
+  "domains": [
+   "D06",
+   "D05"
+  ],
+  "level": 3,
+  "parent": "thm.ai-governance",
+  "time": {
+   "start_ya": 3,
+   "end_ya": null,
+   "label": "2023年〜"
+  },
+  "epistemic": "fact",
+  "confidence": "high",
+  "sources": [
+   "src.c7-r3-18",
+   "src.c7-r3-19",
+   "src.c7-r3-20",
+   "src.c7-r3-21",
+   "src.c7-r3-22",
+   "src.c7-r3-23",
+   "src.c7-r3-25",
+   "src.c7-r3-26",
+   "src.c7-r3-27"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S07"
+  ],
+  "history": [
+   {
+    "map_version": "1.7",
+    "change": "作成",
+    "reason": "サイクル0007（L0007 学問体系と生成AIの位置）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "con.ai-copyright",
+  "type": "concept",
+  "title": {
+   "ja": "AIの学習と著作権",
+   "en": "AI training and copyright"
+  },
+  "summary": "米国では、合法に購入した書籍での学習をフェアユースとし海賊版の保存はそうでないとした判断（2025）と15億ドルの和解（2026年承認、判例ではない）、生成しないAIの学習のフェアユースを否定した控訴審（2026）がある。英国の控訴院（2026年12月）はモデルの重みは侵害複製物でないとした。日本の著作権法30条の4は非享受目的の利用を原則認める。判断は国・事案・学習の場所で分かれる。",
+  "domains": [
+   "D06",
+   "D09"
+  ],
+  "level": 3,
+  "parent": "thm.ai-governance",
+  "time": {
+   "start_ya": 2,
+   "end_ya": null,
+   "label": "2024年〜"
+  },
+  "epistemic": "debate",
+  "confidence": "medium",
+  "sources": [
+   "src.c7-r3-28",
+   "src.c7-r3-29",
+   "src.c7-r3-30",
+   "src.c7-r3-31",
+   "src.c7-r3-32"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S07"
+  ],
+  "history": [
+   {
+    "map_version": "1.7",
+    "change": "作成",
+    "reason": "サイクル0007（L0007 学問体系と生成AIの位置）の確認済みの主張から"
+   }
+  ]
+ },
+ {
+  "id": "con.chip-export-controls",
+  "type": "concept",
+  "title": {
+   "ja": "先端半導体と計算能力の輸出規制",
+   "en": "Export controls on advanced chips and compute"
+  },
+  "summary": "米国は2022年10月に先端半導体と製造装置の対中輸出を規制し、2023・2024年に強化した。2025年以降、売上の一部納付を条件に一部チップの販売を認める方向に変わったが、中国は独自の輸入許可制度を設けた。2026年11月には海外のデータセンター経由の計算能力の提供も許可制にした。安全保障と産業利益の間で政策が揺れている。",
+  "domains": [
+   "D06",
+   "D04"
+  ],
+  "level": 3,
+  "parent": "thm.ai-governance",
+  "time": {
+   "start_ya": 4,
+   "end_ya": null,
+   "label": "2022年〜"
+  },
+  "epistemic": "fact",
+  "confidence": "medium",
+  "sources": [
+   "src.c7-r3-36",
+   "src.c7-r3-37"
+  ],
+  "verification": {
+   "status": "verified",
+   "date": "2026-12-27",
+   "by": "verifier（L0007の主張照合）"
+  },
+  "target_level": 2,
+  "curriculum": [
+   "P01-S07"
+  ],
+  "history": [
+   {
+    "map_version": "1.7",
+    "change": "作成",
+    "reason": "サイクル0007（L0007 学問体系と生成AIの位置）の確認済みの主張から"
    }
   ]
  }

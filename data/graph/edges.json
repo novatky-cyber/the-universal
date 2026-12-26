@@ -2345,5 +2345,399 @@
    "src.afina-lewis2023",
    "src.gibbons2026-wotr"
   ]
+ },
+ {
+  "id": "e.0244",
+  "from": "evt.computation-theory",
+  "to": "evt.turing-1950",
+  "type": "precedes",
+  "epistemic": "fact",
+  "note": "チューリング機械（1936）の定義の上に、1950年の「機械は考えるか」の問いが立てられた",
+  "sources": [
+   "src.c7-r1-07",
+   "src.c7-r1-06"
+  ]
+ },
+ {
+  "id": "e.0245",
+  "from": "evt.mechanical-calculation",
+  "to": "evt.turing-1950",
+  "type": "raises",
+  "epistemic": "debate",
+  "note": "ラブレスの「機械は独創しない」という注記に、チューリングが1950年に応じた",
+  "sources": [
+   "src.c7-r1-06"
+  ]
+ },
+ {
+  "id": "e.0246",
+  "from": "evt.computation-theory",
+  "to": "evt.artificial-neurons",
+  "type": "enables",
+  "epistemic": "fact",
+  "note": "神経細胞を論理素子とみなす発想は、論理学・計算理論・神経科学の合流から生まれた",
+  "sources": [
+   "src.c7-r1-11"
+  ]
+ },
+ {
+  "id": "e.0247",
+  "from": "evt.artificial-neurons",
+  "to": "evt.dartmouth",
+  "type": "precedes",
+  "epistemic": "fact",
+  "note": "ダートマスの提案書は研究テーマに「ニューロン網」を含めていた",
+  "sources": [
+   "src.c7-r1-13"
+  ]
+ },
+ {
+  "id": "e.0248",
+  "from": "evt.dartmouth",
+  "to": "con.symbolic-and-statistical-ai",
+  "type": "enables",
+  "epistemic": "theory",
+  "note": "「人工知能」という名前のもとで研究共同体が形成された（起点としての意義は誇張されがちとする指摘もある）",
+  "sources": [
+   "src.c7-r1-13",
+   "src.c7-c-05"
+  ]
+ },
+ {
+  "id": "e.0249",
+  "from": "con.expert-systems",
+  "to": "evt.ai-winters",
+  "type": "causes",
+  "epistemic": "debate",
+  "note": "規則の保守の難しさと期待の過大さが1980年代末の後退につながった（深さの評価は論争）",
+  "sources": [
+   "src.nilsson2009"
+  ]
+ },
+ {
+  "id": "e.0250",
+  "from": "evt.fifth-generation",
+  "to": "evt.ai-winters",
+  "type": "part_of",
+  "epistemic": "debate",
+  "note": "1980年代の各国の大型計画と、その評価の分かれ方",
+  "sources": [
+   "src.c7-r1-29",
+   "src.nilsson2009"
+  ]
+ },
+ {
+  "id": "e.0251",
+  "from": "evt.artificial-neurons",
+  "to": "evt.backpropagation",
+  "type": "precedes",
+  "epistemic": "fact",
+  "note": "多層のネットを学習させる問題が、誤差逆伝播法で実用的に解かれた",
+  "sources": [
+   "src.c7-r1-21",
+   "src.c7-r1-18"
+  ]
+ },
+ {
+  "id": "e.0252",
+  "from": "evt.backpropagation",
+  "to": "evt.imagenet-alexnet",
+  "type": "enables",
+  "epistemic": "fact",
+  "note": "AlexNet は誤差逆伝播法で学習した深い畳み込みネットだった",
+  "sources": [
+   "src.c7-r1-34b",
+   "src.c7-r1-23"
+  ]
+ },
+ {
+  "id": "e.0253",
+  "from": "con.gpu-compute",
+  "to": "evt.imagenet-alexnet",
+  "type": "enables",
+  "epistemic": "theory",
+  "note": "ゲーム用GPUの転用が深い畳み込みネットの学習を実用にした（ハードウェアの宝くじ）",
+  "sources": [
+   "src.c7-r1-34b",
+   "src.c7-c-02"
+  ]
+ },
+ {
+  "id": "e.0254",
+  "from": "evt.imagenet-alexnet",
+  "to": "evt.alphago",
+  "type": "precedes",
+  "epistemic": "fact",
+  "note": "深層学習の再起ののち、学習と探索を組み合わせた AlphaGo が囲碁で人間の第一人者に勝った",
+  "sources": [
+   "src.c7-r1-34c"
+  ]
+ },
+ {
+  "id": "e.0255",
+  "from": "con.statistical-nlp",
+  "to": "evt.transformer",
+  "type": "precedes",
+  "epistemic": "theory",
+  "note": "分布仮説・統計的言語モデル・語のベクトルの流れの上に、注意機構による言語モデルが立った",
+  "sources": [
+   "src.c7-r1-33",
+   "src.vaswani2017"
+  ]
+ },
+ {
+  "id": "e.0256",
+  "from": "evt.transformer",
+  "to": "evt.pretrained-lm",
+  "type": "enables",
+  "epistemic": "fact",
+  "note": "GPT と BERT は Transformer を大量の文章で事前学習したモデルだった",
+  "sources": [
+   "src.c7-r2-01",
+   "src.c7-r2-02"
+  ]
+ },
+ {
+  "id": "e.0257",
+  "from": "con.scaling-laws",
+  "to": "evt.pretrained-lm",
+  "type": "supports",
+  "epistemic": "theory",
+  "note": "規模を大きくすると誤差が規則的に下がるという経験則が、GPT-3 規模のモデルへの投資の見通しを与えた",
+  "sources": [
+   "src.c7-r2-05"
+  ]
+ },
+ {
+  "id": "e.0258",
+  "from": "con.scaling-laws",
+  "to": "con.compute-concentration",
+  "type": "causes",
+  "epistemic": "hypothesis",
+  "note": "規模の拡大の見通しが、計算資源への巨額の投資と少数企業への集中を後押ししたという解釈（動機の実証は未確認）",
+  "sources": [
+   "src.c7-r2-13",
+   "src.c7-c-10"
+  ]
+ },
+ {
+  "id": "e.0259",
+  "from": "evt.pretrained-lm",
+  "to": "con.rlhf",
+  "type": "precedes",
+  "epistemic": "fact",
+  "note": "InstructGPT は GPT-3 を人の評価で調整したもの",
+  "sources": [
+   "src.c7-r2-08"
+  ]
+ },
+ {
+  "id": "e.0260",
+  "from": "con.rlhf",
+  "to": "evt.chatgpt",
+  "type": "enables",
+  "epistemic": "fact",
+  "note": "ChatGPT は GPT-3.5 系の基盤を RLHF で対話向けに調整したもの",
+  "sources": [
+   "src.openai-chatgpt"
+  ]
+ },
+ {
+  "id": "e.0261",
+  "from": "evt.internet",
+  "to": "evt.chatgpt",
+  "type": "enables",
+  "epistemic": "hypothesis",
+  "note": "インターネットとスマートフォンの普及が、無料の対話画面の急速な普及を支えたという解釈",
+  "sources": [
+   "src.c7-r2-18"
+  ]
+ },
+ {
+  "id": "e.0262",
+  "from": "evt.internet",
+  "to": "con.big-data",
+  "type": "enables",
+  "epistemic": "fact",
+  "note": "ウェブの文章が収集・公開され、学習データになった（英語に偏る）",
+  "sources": [
+   "src.c7-r2-22",
+   "src.c7-c-09"
+  ]
+ },
+ {
+  "id": "e.0263",
+  "from": "con.big-data",
+  "to": "evt.pretrained-lm",
+  "type": "requires",
+  "epistemic": "fact",
+  "note": "事前学習はウェブ規模の文章を前提とした",
+  "sources": [
+   "src.c7-r2-03",
+   "src.c7-r2-04"
+  ]
+ },
+ {
+  "id": "e.0264",
+  "from": "con.rlhf",
+  "to": "evt.agents-multimodal",
+  "type": "precedes",
+  "epistemic": "fact",
+  "note": "人の評価による調整の後、正解に報酬を与える強化学習で長く考えるよう調整する方式が加わった",
+  "sources": [
+   "src.c7-r2-24",
+   "src.c7-r2-25"
+  ]
+ },
+ {
+  "id": "e.0265",
+  "from": "con.reasoning-models",
+  "to": "con.ai-energy-demand",
+  "type": "causes",
+  "epistemic": "theory",
+  "note": "使うときに多くの計算を使う方式は、利用時の電力需要を増やす方向に働く",
+  "sources": [
+   "src.c7-r2-24",
+   "src.c7-r2-30"
+  ]
+ },
+ {
+  "id": "e.0266",
+  "from": "con.compute-concentration",
+  "to": "con.ai-energy-demand",
+  "type": "causes",
+  "epistemic": "theory",
+  "note": "計算資源の拡大がデータセンターの電力需要の急増をもたらした",
+  "sources": [
+   "src.c7-r2-21"
+  ]
+ },
+ {
+  "id": "e.0267",
+  "from": "con.chip-export-controls",
+  "to": "con.reasoning-models",
+  "type": "raises",
+  "epistemic": "theory",
+  "note": "輸出規制の下で学習した DeepSeek-R1 が、計算資源の制約下でも効率化で追いつけるかという問いを生んだ",
+  "sources": [
+   "src.c7-r2-26",
+   "src.c7-r3-36"
+  ]
+ },
+ {
+  "id": "e.0268",
+  "from": "con.semiconductor",
+  "to": "con.chip-export-controls",
+  "type": "raises",
+  "epistemic": "fact",
+  "note": "先端半導体が安全保障の対象になった",
+  "sources": [
+   "src.c7-r3-36"
+  ]
+ },
+ {
+  "id": "e.0269",
+  "from": "con.understanding-debate",
+  "to": "q.what-is-intelligence",
+  "type": "addresses",
+  "epistemic": "debate",
+  "note": "「理解」の論争は、知能とは何かという問いへの一つの取り組み",
+  "sources": [
+   "src.c7-r3-07",
+   "src.c7-r3-09"
+  ]
+ },
+ {
+  "id": "e.0270",
+  "from": "evt.turing-1950",
+  "to": "con.understanding-debate",
+  "type": "raises",
+  "epistemic": "debate",
+  "note": "模倣ゲームに合格することが思考・理解の十分条件かという問い",
+  "sources": [
+   "src.c7-r3-05"
+  ]
+ },
+ {
+  "id": "e.0271",
+  "from": "con.hallucination",
+  "to": "con.understanding-debate",
+  "type": "supports",
+  "epistemic": "debate",
+  "note": "もっともらしい誤りは、出力の真偽への「無関心」を示すとして理解の否定側の論拠にされる",
+  "sources": [
+   "src.c7-c-14-b"
+  ]
+ },
+ {
+  "id": "e.0272",
+  "from": "con.ai-copyright",
+  "to": "con.big-data",
+  "type": "raises",
+  "epistemic": "debate",
+  "note": "学習データの利用がフェアユース・30条の4などで許されるかという問い",
+  "sources": [
+   "src.c7-r3-28",
+   "src.c7-r3-32"
+  ]
+ },
+ {
+  "id": "e.0273",
+  "from": "evt.chatgpt",
+  "to": "con.ai-regulation",
+  "type": "causes",
+  "epistemic": "theory",
+  "note": "生成AIの急速な普及が、汎用AIモデルや生成物の表示を扱う規制を促した",
+  "sources": [
+   "src.c7-r3-25",
+   "src.c7-r3-20"
+  ]
+ },
+ {
+  "id": "e.0274",
+  "from": "con.postwar-institutions",
+  "to": "con.ai-regulation",
+  "type": "analogous",
+  "epistemic": "theory",
+  "note": "国連の科学パネルとグローバル対話は、IPCC に似た「科学的評価」と「政策対話」を分ける設計",
+  "sources": [
+   "src.c7-r3-27"
+  ]
+ },
+ {
+  "id": "e.0275",
+  "from": "evt.electrification",
+  "to": "q.ai-vs-past-revolutions",
+  "type": "analogous",
+  "epistemic": "debate",
+  "note": "電化では生産性に効くまで数十年かかった。生成AIでも同じ遅れが起きるかは論争",
+  "sources": [
+   "src.david1990",
+   "src.c7-r3-17"
+  ]
+ },
+ {
+  "id": "e.0276",
+  "from": "con.rlhf",
+  "to": "q.ai-society",
+  "type": "raises",
+  "epistemic": "fact",
+  "note": "調整を支える評価・ラベル付けの労働の条件が問題になった",
+  "sources": [
+   "src.c7-r3-33",
+   "src.c7-r3-35"
+  ]
+ },
+ {
+  "id": "e.0277",
+  "from": "con.disciplinary-evidence",
+  "to": "q.why-genai-2020s",
+  "type": "applies",
+  "epistemic": "theory",
+  "note": "成立条件を、技術・経済・法・労働の別々の証拠で確かめる必要がある",
+  "sources": [
+   "src.c7-r1-02",
+   "src.c7-r1-04"
+  ]
  }
 ]
